@@ -30,12 +30,42 @@ Hooks.once('babele.init', (babele) => {
   babele.registerMapping({Actor: system, Item: system, ActiveEffect: system});
 });
 
+// Oggetti copiati da versioni precedenti del sistema hanno la descrizione inglese con piccole differenze di
+// formulazione rispetto al testo attuale. Si usa la traduzione del testo piu' simile solo se e' quasi identico
+// (>= 80% di parole in comune, oppure >= 75% se contiene gli stessi numeri e dadi): altrimenti resta com'e'.
+const FUZZY_SAME_NUMBERS = 0.75;
+const FUZZY_MIN = 0.8;
+const fuzzyIndex = new WeakMap();
+const plain = (t) => t.replace(/@[A-Za-z]+\[[^\]]*\](\{[^}]*\})?/g, ' ').replace(/<[^>]*>/g, ' ');
+const tokens = (t) => new Set(plain(t).toLowerCase().replace(/[^a-z0-9]+/g, ' ').split(' ').filter((w) => w.length > 2));
+const numbers = (t) => (plain(t).match(/\d*d\d+|\d+/gi) ?? []).map((x) => x.toLowerCase()).sort().join(',');
+function fuzzyText(v, dict) {
+  if (v.length < 60) return undefined;
+  let index = fuzzyIndex.get(dict);
+  if (!index) {
+    index = Object.keys(dict.texts).filter((k) => k.length >= 60).map((k) => ({k, t: tokens(k), n: numbers(k)}));
+    fuzzyIndex.set(dict, index);
+  }
+  const t = tokens(v);
+  if (t.size < 8) return undefined;
+  const n = numbers(v);
+  let best = null, bestScore = 0;
+  for (const c of index) {
+    let common = 0;
+    for (const w of t) if (c.t.has(w)) common++;
+    const score = common / (t.size + c.t.size - common);
+    if (score < FUZZY_SAME_NUMBERS || (score < FUZZY_MIN && c.n !== n)) continue;
+    if (score > bestScore) { bestScore = score; best = c; }
+  }
+  return best ? dict.texts[best.k] : undefined;
+}
+
 // Returns the translated value, or undefined when nothing changes. Only exact English originals are replaced,
 // so texts edited by users stay untouched.
 function translateValue(v, key, parentKey, dict) {
   if (typeof v === 'string') {
     if (key === 'name') return NAME_PARENTS.has(parentKey) ? dict.names[v] : undefined;
-    if (TEXT_KEYS.has(key) || (key === 'value' && parentKey === 'summary')) return dict.texts[v];
+    if (TEXT_KEYS.has(key) || (key === 'value' && parentKey === 'summary')) return dict.texts[v] ?? fuzzyText(v, dict);
     return undefined;
   }
   if (Array.isArray(v)) {

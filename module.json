@@ -2,7 +2,7 @@
  "id": "projectfu-it-babele",
  "title": "Fabula Ultima (projectfu) - Traduzione italiana dei compendi",
  "description": "Traduzione italiana dei compendi di projectfu tramite Babele. I testi dei manuali sono cifrati e si sbloccano caricando i PDF italiani che possiedi (Impostazioni > Sblocca traduzione). Include il pulsante per tradurre gli elementi del mondo.",
- "version": "0.3.0",
+ "version": "0.3.1",
  "compatibility": {
   "minimum": "13",
   "verified": "14"
@@ -38,7 +38,7 @@
  },
  "url": "https://github.com/Dlico23/fu-babele-italiano",
  "manifest": "https://github.com/Dlico23/fu-babele-italiano/releases/latest/download/module.json",
- "download": "https://github.com/Dlico23/fu-babele-italiano/releases/download/v0.3.0/projectfu-it-babele.zip",
+ "download": "https://github.com/Dlico23/fu-babele-italiano/releases/download/v0.3.1/projectfu-it-babele.zip",
  "bugs": "https://github.com/Dlico23/fu-babele-italiano/issues",
  "readme": "https://github.com/Dlico23/fu-babele-italiano#readme",
  "authors": [

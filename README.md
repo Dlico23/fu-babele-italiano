@@ -32,3 +32,5 @@ Codice sotto licenza MIT (vedi `LICENSE`). Il contenuto di `locked/` è una trad
 
 ## English (short)
 Italian translation of the *projectfu* (Fabula Ultima) compendia for Foundry VTT, via Babele. The translated text taken from the Italian manuals ships **encrypted**; the GM unlocks each part by selecting the matching Italian PDFs (read locally in the browser, never uploaded). Requires HTTPS or localhost. Unofficial fan project.
+
+Istruzioni complete passo per passo: [ISTRUZIONI.md](ISTRUZIONI.md).
