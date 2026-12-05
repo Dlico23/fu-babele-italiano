@@ -1,0 +1,56 @@
+{
+ "version": 1,
+ "groups": {
+  "core": {
+   "manual": "Fabula Ultima - Manuale Base",
+   "entries": 1200,
+   "dict": 2949,
+   "bytes": 3096856
+  },
+  "hf": {
+   "manual": "Fabula Ultima - Atlante - High Fantasy",
+   "entries": 109,
+   "dict": 261,
+   "bytes": 362015
+  },
+  "nf": {
+   "manual": "Fabula Ultima - Atlante - Natural Fantasy",
+   "entries": 76,
+   "dict": 260,
+   "bytes": 380358
+  },
+  "tf": {
+   "manual": "Fabula Ultima - Atlante - Techno Fantasy",
+   "entries": 142,
+   "dict": 350,
+   "bytes": 403210
+  },
+  "ps": {
+   "manual": "Fabula Ultima - Premi Start",
+   "entries": 0,
+   "dict": 0,
+   "bytes": 59
+  }
+ },
+ "free": [
+  "projectfu._packs-folders.json",
+  "projectfu.actor-active-effects.json",
+  "projectfu.basic-equipment.json",
+  "projectfu.classes.json",
+  "projectfu.consumables.json",
+  "projectfu.equipment-active-effects.json",
+  "projectfu.game-master-active-effects.json",
+  "projectfu.game-master.json",
+  "projectfu.handouts.json",
+  "projectfu.heroic-skill-active-effects.json",
+  "projectfu.heroic-skills.json",
+  "projectfu.npcs.json",
+  "projectfu.rare-equipment.json",
+  "projectfu.rollable-tables.json",
+  "projectfu.skill-spell-active-effects.json",
+  "projectfu.skills.json",
+  "projectfu.technospheres.json",
+  "projectfu.vehicle-modules.json",
+  "dict.json"
+ ]
+}

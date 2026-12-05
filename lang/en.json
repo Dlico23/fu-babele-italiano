@@ -1,0 +1,31 @@
+{
+  "PFUIT": {
+    "TranslateWorld": {
+      "Name": "Translate world elements",
+      "Label": "Translate elements",
+      "Hint": "Translates into Italian the world actors, items, journals and tables still identical to the English projectfu compendium originals. Manually edited texts stay unchanged.",
+      "Title": "Translate world elements",
+      "Confirm": "Replace with the Italian translation the world names and texts still identical to the English original? This modifies world documents: make a backup first.",
+      "Start": "Translating world elements...",
+      "Done": "Translation complete: {count} documents updated.",
+      "Busy": "Translation already running.",
+      "GMOnly": "Only the GM can translate world elements.",
+      "Error": "Translation stopped: {error}"
+    },
+    "Unlock": {
+      "Name": "Unlock translation",
+      "Label": "Unlock with your manuals",
+      "Hint": "Select the Italian PDFs of your manuals (Core Rulebook, Atlases) to unlock the matching compendium translation. PDFs are read in your browser and are neither uploaded nor stored.",
+      "Title": "Unlock the translation",
+      "Intro": "Select the PDFs of the manuals you own. Each manual unlocks its own part:",
+      "Go": "Unlock",
+      "GMOnly": "Only the GM can unlock the translation.",
+      "Reading": "Reading PDFs...",
+      "Result": "Unlocked {ok} of {total} manuals.",
+      "Unrecognized": "Not recognized: {names} (different edition?).",
+      "Reload": "Reload the world to apply the translation?",
+      "Error": "Unlock stopped: {error}",
+      "NoCrypto": "A secure (HTTPS) connection is required to unlock the translation."
+    }
+  }
+}

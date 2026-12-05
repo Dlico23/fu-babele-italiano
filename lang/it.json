@@ -1,0 +1,31 @@
+{
+  "PFUIT": {
+    "TranslateWorld": {
+      "Name": "Traduci elementi del mondo",
+      "Label": "Traduci elementi",
+      "Hint": "Traduce in italiano attori, oggetti, diari e tabelle del mondo ancora identici all'originale inglese dei compendi projectfu. I testi modificati a mano restano invariati.",
+      "Title": "Traduci elementi del mondo",
+      "Confirm": "Sostituire con la traduzione italiana i nomi e i testi del mondo ancora identici all'originale inglese? L'operazione modifica i documenti del mondo: fai prima un backup.",
+      "Start": "Traduzione degli elementi del mondo in corso...",
+      "Done": "Traduzione completata: {count} documenti aggiornati.",
+      "Busy": "Traduzione già in corso.",
+      "GMOnly": "Solo il GM può tradurre gli elementi del mondo.",
+      "Error": "Traduzione interrotta: {error}"
+    },
+    "Unlock": {
+      "Name": "Sblocca traduzione",
+      "Label": "Sblocca con i manuali",
+      "Hint": "Carica i PDF italiani dei tuoi manuali (Manuale Base, Atlanti) per sbloccare la traduzione dei compendi corrispondenti. I PDF vengono letti nel tuo browser e non sono inviati né salvati.",
+      "Title": "Sblocca la traduzione",
+      "Intro": "Seleziona i PDF dei manuali che possiedi. Ogni manuale sblocca la propria parte:",
+      "Go": "Sblocca",
+      "GMOnly": "Solo il GM può sbloccare la traduzione.",
+      "Reading": "Lettura dei PDF in corso...",
+      "Result": "Sbloccati {ok} manuali su {total}.",
+      "Unrecognized": "Non riconosciuti: {names} (edizione diversa?).",
+      "Reload": "Ricaricare il mondo per applicare la traduzione?",
+      "Error": "Sblocco interrotto: {error}",
+      "NoCrypto": "Serve una connessione sicura (HTTPS) per sbloccare la traduzione."
+    }
+  }
+}

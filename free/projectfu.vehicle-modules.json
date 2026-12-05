@@ -1,0 +1,10 @@
+{
+ "label": "Moduli dei Veicoli",
+ "folders": {
+  "Armor Modules": "Moduli Armatura",
+  "Support Modules": "Moduli di Supporto",
+  "Vehicle Frames": "Strutture dei Veicoli",
+  "Weapons Modules": "Moduli Arma"
+ },
+ "entries": {}
+}

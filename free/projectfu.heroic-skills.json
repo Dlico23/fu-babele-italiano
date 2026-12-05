@@ -1,0 +1,274 @@
+{
+ "label": "Abilità Eroiche",
+ "folders": {
+  "Heroic Skills [BC]": "Abilità Eroiche [BC]",
+  "Heroic Skills [CR]": "Abilità Eroiche [CR]",
+  "Heroic Skills [HF]": "Abilità Eroiche [HF]",
+  "Heroic Skills [NF]": "Abilità Eroiche [NF]",
+  "Heroic Skills [TF]": "Abilità Eroiche [TF]",
+  "Spells": "Incantesimi"
+ },
+ "entries": {
+  "yfJzxbsgRbI0LCpt": {
+   "name": "Anatomista",
+   "system": {
+    "summary": {
+     "value": "Ottieni benefici speciali quando combatti creature che appartengono a determinate Specie."
+    },
+    "description": "<p><strong>Requisiti:</strong> devi aver padroneggiato una o più Classi tra <strong>Furia</strong>, <strong>Sapiente</strong>, <strong>Tiratore</strong> e <strong>Maestro d’Armi</strong>, e aver acquisito l’Abilità <strong>Sapere è Potere</strong>.</p><hr><p>Ogni volta che acquisisci questa Abilità Eroica, scegli <strong>due</strong> Specie tra <strong>bestia</strong>, <strong>costrutto</strong>, <strong>demone</strong>, <strong>elementale</strong>, <strong>mostro</strong>, <strong>pianta</strong> e <strong>non morto</strong>.</p><p>Quando infliggi danno a una creatura della Specie <strong>umanoide</strong> o di una Specie che hai scelto per questa Abilità Eroica, puoi scegliere un’opzione:</p><ul><li><p>Infliggi 5 danni extra a quella creatura.</p></li><li><p>Quella creatura diventa <strong>vacillante</strong> fino al termine della scena. Quando una creatura <strong>vacillante</strong> recupera Punti Vita e/o Punti Mente, recupera invece <strong>metà</strong> del normale ammontare di PV e/o PM e smette di essere <strong>vacillante</strong>.</p></li></ul><p>Questa Abilità Eroica può essere acquisita <strong>fino a tre volte</strong>.</p>"
+   }
+  },
+  "uDjrET5eZnO6yaoQ": {
+   "name": "Sacrificio Arcano",
+   "system": {
+    "summary": {
+     "value": "Congeda un Arcanum per proteggere il tuo gruppo."
+    },
+    "description": "<p><strong>Requisiti:</strong> devi aver padroneggiato una o più Classi tra <strong>Arcanista</strong> e <strong>Guardiano</strong>.</p><hr><p>Una volta per scena, quando tu e/o uno o più alleati a te visibili venite ridotti a 0 Punti Vita, se sei <strong>fuso</strong> con un Arcanum, potete invece rimanere con esattamente 1 Punto Vita. Se lo fai, devi immediatamente <strong>congedare</strong> quell’Arcanum (senza applicare alcun effetto di congedo) e non puoi evocarlo di nuovo fino al termine della scena.</p><hr><p><strong>Ottieni:</strong> @GAIN[1 hp]</p>"
+   }
+  },
+  "iTh63cnp8IVawDwH": {
+   "name": "Nascita del Crudele",
+   "system": {
+    "summary": {
+     "value": "Trasforma un PNG morto in un servitore"
+    },
+    "description": "<p><strong>Requisiti:</strong> devi aver padroneggiato la Classe <strong>Necromante</strong>.</p><hr><p>Quando muore un PNG a te visibile che non sia un <strong>Cattivo</strong> e che appartenga alla Specie <strong>bestia</strong>, <strong>umanoide</strong>, <strong>mostro</strong> o <strong>pianta</strong>, puoi spendere 2 Punti Sepolcro e <strong>ridurre i tuoi Punti Vita e Punti Mente massimi</strong> di un ammontare pari al <strong>livello</strong> di quel PNG. Se lo fai, il suo cadavere diventa un <strong>servitore</strong> che obbedisce ai tuoi comandi telepatici:</p><ul><li>La sua <strong>Specie</strong> diventa <strong>non morto</strong> e ottiene tutte le <strong>regole dei non morti</strong> (vedi <strong>Manuale Base</strong>, pag. <strong>305</strong>). Le nuove Affinità ai danni da <strong>ombra</strong>, <strong>luce</strong> e <strong>veleno</strong> sovrascrivono qualsiasi Affinità preesistente, ma per il resto le regole della Specie originale vengono <strong>mantenute</strong>.</li><li>Il suo <strong>Rango</strong> diventa <strong>soldato</strong>; se la creatura originale era di rango <strong>élite</strong> o <strong>campione</strong>, il GM deve ridurre di conseguenza i PV e i PM del servitore (le Abilità vengono <strong>mantenute</strong>).</li><li>Il servitore appena creato è una creatura completamente nuova e ha PV pieni, PM pieni e nessuno status. Mantiene l’<strong>equipaggiamento</strong> della creatura originale (se presente).</li><li>Il tuo servitore svolge un proprio turno durante i conflitti, e il Game Master deve considerarlo come un <strong>Personaggio Giocante aggiuntivo</strong> quando prepara un conflitto.</li><li>Quando ti <strong>riposi</strong>, anche il tuo servitore ottiene tutti i benefici del riposo.</li><li>Se il tuo servitore viene ridotto a 0 Punti Vita, se ti trovi a <strong>più di 1 giorno di viaggio</strong> da esso, o se muori o perdi i sensi, viene immediatamente distrutto.</li><li>Puoi anche distruggere il tuo servitore <strong>in qualsiasi momento</strong>; ma durante una scena di conflitto puoi farlo solo nel tuo turno, mentre nessun altro effetto è in fase di risoluzione. Se vuoi creare un nuovo servitore, devi prima distruggere quello attuale.</li><li>Se il tuo servitore viene distrutto, i tuoi PV e PM massimi <strong>tornano normali</strong>.</li></ul>"
+   }
+  },
+  "OSJ4PCp6GmSnLaS3": {
+   "name": "Bianco & Nero",
+   "system": {
+    "summary": {
+     "value": "Modifica il tuo set Doppio Guaio; i jolly diventano più potenti."
+    },
+    "description": "<p><strong>Requisiti:</strong> devi aver padroneggiato una o più Classi tra <strong>Asso delle Carte</strong>, <strong>Lama Oscura</strong>, <strong>Entropista</strong> e <strong>Spiritista</strong>.</p><hr><p>Quando risolvi l’effetto <strong>Doppio Guaio</strong>, puoi far sì che tutto il suo danno diventi <strong>luce</strong> od <strong>ombra</strong> (anziché di un tipo corrispondente ai <strong>segni</strong> delle carte risolte).</p><p>Inoltre, finché c’è un <strong>jolly</strong> nella tua <strong>pila degli scarti</strong>, tutto il danno inflitto dai tuoi effetti <strong>Scala Accecante</strong>, <strong>Doppio Guaio</strong> e <strong>Scala Magica</strong> ignora Immunità e Resistenze.</p>"
+   }
+  },
+  "qDXaDmoLcasT2o37": {
+   "name": "Tattica dell'Ala Spezzata",
+   "system": {
+    "summary": {
+     "value": "Potenzi gli attacchi dei nemici per ingannarli."
+    },
+    "description": "<p><strong>Requisiti:</strong> devi aver padroneggiato una o più Classi tra <strong>Comandante</strong> e <strong>Guardiano</strong>.</p><hr><p>Dopo che un nemico a te visibile ha effettuato un <strong>Test di Precisione</strong> o un <strong>Test di Magia</strong> per un incantesimo offensivo (@ICON[offensive]) durante il suo turno in un conflitto, puoi conferirgli un bonus di +3 al Risultato del Test. Se lo fai, scegli un'opzione:</p><ul><li><p>Tu e ciascun alleato in grado di sentirti ottenete Resistenza a tutti i tipi di danno fino al termine di questo turno.</p></li><li><p>Tu e ciascun alleato in grado di sentirti infliggete 5 danni extra fino al termine di questo turno.</p></li></ul><p>Una volta che hai usato questa Abilità, non puoi usarla di nuovo fino all'inizio del tuo prossimo turno.</p><hr><p><strong>Tu e i tuoi alleati ottenete:</strong> @EFFECT[pfu-broken-wing-tactic-resistance]</p>"
+   }
+  },
+  "6xjSns6UPuZcIbXs": {
+   "name": "Avanguardia di Carte",
+   "system": {
+    "summary": {
+     "value": "Disponi delle carte come Carte Avanguardia."
+    },
+    "description": "<p><strong>Requisiti:</strong> devi aver padroneggiato la Classe <strong>Asso di Carte</strong>.</p><hr><p>Quando scarti delle carte a causa dell'Abilità <strong>Carte Magiche</strong>, puoi sceglierne 1 e posarla coperta davanti a te come <strong>carta avanguardia</strong> anziché metterla nella tua <strong>pila degli scarti</strong>. Puoi farlo solo se hai <strong>due o meno carte avanguardia</strong> in gioco.</p><p>Quando una fonte infligge danno a te e/o a uno o più alleati a te visibili, puoi rivelare una delle tue <strong>carte avanguardia</strong> in gioco. Se lo fai e quella carta è un <strong>jolly</strong> o il suo <strong>seme</strong> corrisponde al tipo di danno inflitto da quella fonte, tu e ciascun alleato a te visibile ottenete Resistenza a quel tipo di danno fino al termine del turno attuale; dopodiché, metti la <strong>carta avanguardia</strong> rivelata in cima alla tua <strong>pila degli scarti</strong>, e smette di essere una <strong>carta avanguardia</strong>.</p><p>Puoi guardare le tue <strong>carte avanguardia</strong> in qualsiasi momento. Al termine di ogni conflitto, se hai una o più <strong>carte avanguardia</strong> in gioco, rimescolale nel tuo mazzo.</p><hr><p><strong>Tu e i tuoi alleati ottenete:</strong> @EFFECT[pfu-card-vanguard-air], @EFFECT[pfu-card-vanguard-earth], @EFFECT[pfu-card-vanguard-fire] oppure @EFFECT[pfu-card-vanguard-ice]</p>"
+   }
+  },
+  "ngt7aBn7AykfzJDg": {
+   "name": "Maestro del Duello",
+   "system": {
+    "summary": {
+     "value": "Le tue Coppie Magiche potenziano i tuoi attacchi."
+    },
+    "description": "<p><strong>Requisiti:</strong> devi aver padroneggiato una o più Classi tra <strong>Asso di Carte</strong>, <strong>Furia</strong>, <strong>Canaglia</strong>, <strong>Tiratore</strong> e <strong>Maestro d'Armi</strong>.</p><hr><p>Quando risolvi l'effetto <strong>Coppia Magica</strong>, se attacchi con un'arma della Categoria <strong>arcana</strong>, <strong>pugnale</strong>, <strong>da fuoco</strong>, <strong>spada</strong> o <strong>da lancio</strong>, infliggi danni extra pari a <strong>【il valore comune delle carte risolte】</strong> e recuperi un ammontare di Punti Mente pari a <strong>【il doppio del valore comune delle carte risolte】</strong>. Ad esempio, risolvendo una coppia di <strong>5</strong> infliggi 5 danni extra e recuperi 10 Punti Mente.</p>"
+   }
+  },
+  "HvneaDgpLe2cAKH7": {
+   "name": "Flusso di Yin e Yang",
+   "system": {
+    "summary": {
+     "value": "Alterni danni di elementi diversi per accumulare energia yin e yang."
+    },
+    "description": "<p><strong>Requisiti:</strong> devi aver padroneggiato una o più Classi tra <strong>Danzatore</strong>, <strong>Elementalista</strong>, <strong>Esper</strong> e <strong>Invocatore</strong>.</p><hr><p>Quando infliggi danni da <strong>ombra</strong>, da <strong>terra</strong>, da <strong>ghiaccio</strong> o <strong>fisici</strong> per la prima volta durante un turno, ottieni <strong>1 Punto Yin</strong> e, se hai <strong>almeno 1 Punto Yang</strong>, infliggi 5 danni extra.</p><p>Quando infliggi danni da <strong>aria</strong>, da <strong>fulmine</strong>, da <strong>fuoco</strong> o da <strong>luce</strong> per la prima volta durante un turno, ottieni <strong>1 Punto Yang</strong> e, se hai <strong>almeno 1 Punto Yin</strong>, infliggi 5 danni extra.</p><p>Al termine del tuo turno, se hai <strong>3 o più Punti Yin e/o Yang</strong> e hai <strong>almeno 1 punto di ciascun tipo</strong>, perdi tutti i <strong>Punti Yin e Yang</strong> ed esegui uno dei seguenti effetti in base ai punti che hai perso (esegui <strong>entrambi</strong> in caso di parità):</p><ul><li><p><strong>Maggioranza Yin</strong>: ciascun nemico presente nella scena perde un ammontare di Punti Mente pari a <strong>【metà del tuo livello】</strong>.</p></li><li><p><strong>Maggioranza Yang</strong>: una creatura a te visibile presente nella scena recupera un ammontare di Punti Mente pari a <strong>【il tuo livello】</strong>.</p></li></ul><p>Puoi ottenere e usare <strong>Punti Yin e Yang</strong> solo durante i conflitti, e perdi tutti i tuoi <strong>Punti Yin e Yang</strong> al termine di ogni scena.</p><hr><p><strong>Ottieni:</strong> @EFFECT[pfu-flow-of-yin-and-yang-yin-damage] oppure @EFFECT[pfu-flow-of-yin-and-yang-yang-damage]<br><strong>I nemici perdono:</strong> @LOSS[floor($cl/2) mp]{PM pari a metà livello}<br><strong>Il bersaglio ottiene:</strong> @GAIN[$cl mp]{PM pari al livello}</p>"
+   },
+   "effects": {
+    "BOdb6TWTX2QNTlKe": {
+     "name": "Punti Yin",
+     "description": "<p>Quando infliggi danni da <strong>ombra</strong>, da <strong>terra</strong>, da <strong>ghiaccio</strong> o <strong>fisici</strong> per la prima volta durante un turno, ottieni <strong>1 Punto Yin</strong>.</p><p>Quando infliggi danni da <strong>aria</strong>, da <strong>fulmine</strong>, da <strong>fuoco</strong> o da <strong>luce</strong> per la prima volta durante un turno, se hai <strong>almeno 1 Punto Yin</strong>, infliggi 5 danni extra.</p>"
+    },
+    "ZrG7LHjSFdAFuqjc": {
+     "name": "Punti Yang",
+     "description": "<p>Quando infliggi danni da <strong>aria</strong>, da <strong>fulmine</strong>, da <strong>fuoco</strong> o da <strong>luce</strong> per la prima volta durante un turno, ottieni <strong>1 Punto Yang</strong>.</p><p>Quando infliggi danni da <strong>ombra</strong>, da <strong>terra</strong>, da <strong>ghiaccio</strong> o <strong>fisici</strong> per la prima volta durante un turno, se hai <strong>almeno 1 Punto Yang</strong>, infliggi 5 danni extra.</p>"
+    }
+   }
+  },
+  "UhjNswMk6idkCg0c": {
+   "name": "Rito Proibito",
+   "system": {
+    "summary": {
+     "value": "Ottieni accesso alla combinazione Monarca Proibito. Gli scarti ti danno forza."
+    },
+    "description": "<p><strong>Requisiti:</strong> devi aver padroneggiato una o più Classi tra <strong>Asso di Carte</strong> e <strong>Arcanista</strong>, e devi aver acquisito <strong>3 Livelli Abilità</strong> nell'Abilità <strong>Carte Magiche</strong>.</p><hr><p>Dopo che hai scartato delle carte a causa dell'Abilità <strong>Carte Magiche</strong>, se almeno una di quelle carte è un <strong>jolly</strong>, puoi scegliere un qualsiasi numero di carte <strong>non jolly</strong> nella tua <strong>pila degli scarti</strong> e rimescolarle nel tuo <strong>mazzo</strong>.</p><p>Aggiungi inoltre il seguente <strong>effetto</strong> alla tua lista di <strong>combinazioni</strong>:</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><colgroup><col style=\"width:27.9621%\"></col><col style=\"width:72.0379%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Effetto</strong></td><td style=\"height:17px;border-width:1px\"><strong>Requisiti della combinazione</strong></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Monarca Proibito</strong></td><td style=\"height:17px;border-width:1px\"><p><strong>4 carte</strong> dello <strong>stesso valore</strong>, <strong>nessuna</strong> delle quali è un <strong>jolly</strong> + <strong>1 jolly</strong></p></td></tr></tbody></table><p>Infliggi 777 danni a ciascun nemico a te visibile; il danno è da <strong>luce</strong> se <strong>【il valore comune delle 4 carte】</strong> è <strong>pari</strong>, o da <strong>ombra</strong> se quel valore è <strong>dispari</strong>.</p><p>Se nella tua <strong>pila degli scarti</strong> c'è un <strong>jolly</strong>, il danno inflitto da questo effetto ignora Immunità e Resistenze.</p><p></p>"
+   }
+  },
+  "hZCXliizc1imHjDL": {
+   "name": "Acromorfosi Superiore (Variante)",
+   "system": {
+    "summary": {
+     "value": "Ottieni benefici in base alla Categoria dei tuoi colpi senz'armi."
+    },
+    "description": "<p><strong>Requisiti:</strong> devi aver padroneggiato la Classe <strong>Mutante</strong> e aver acquisito l'Abilità <strong>Acromorfosi</strong>.</p><hr><p>Ottieni i seguenti benefici in base alla Categoria attuale dei tuoi <strong>colpi senz'armi</strong>.</p><ul><li><p><strong>Arcana, da rissa, pugnale, da lancio</strong>: i tuoi attacchi con i colpi senz'armi considerano la Difesa di ciascun bersaglio pari alla sua taglia di dado attuale di Intuito.</p></li><li><p><strong>Arco, spada</strong>: i tuoi attacchi con i <strong>colpi senz'armi</strong> che bersagliano <strong>due o più creature</strong> infliggono 5 danni extra.</p></li><li><p><strong>Da fuoco</strong>, <strong>pesante</strong>: i tuoi <strong>colpi senz'armi</strong> infliggono 5 danni extra ai <strong>costrutti</strong>, e 5 danni extra alle creature non <strong>costrutto</strong> protette da armature pesanti o ricoperte di scaglie spesse (il Game Master ha l'ultima parola sull'applicabilità di questo effetto).</p></li><li><p><strong>Flagello, lancia</strong>: ottieni un bonus di +2 alla Difesa e i tuoi attacchi con i <strong>colpi senz'armi</strong> possono bersagliare le creature <strong>volanti</strong>.</p></li></ul><p>Se i tuoi <strong>colpi senz'armi</strong> sono considerati appartenere a <strong>più di una Categoria</strong> (come nel caso dell'Abilità Eroica @UUID[Compendium.projectfu.heroic-skills.Item.s316rQUTr3lgeTx7]{Adepto della Lama}), ottieni tutti i benefici delle Categorie corrispondenti.</p><hr><p><strong>Ricevi:</strong> @EFFECT[pfu-greater-akromorphosis-damage] oppure @EFFECT[pfu-greater-akromorphosis-defense]</p>"
+   }
+  },
+  "D0wG80uPK1MmHUf5": {
+   "name": "Segreto del Grande Calderone",
+   "system": {
+    "summary": {
+     "value": "Scegli il tipo di bersaglio quando usi l'alchimia."
+    },
+    "description": "<p><strong>Requisiti:</strong> devi aver padroneggiato la Classe <strong>Artefice</strong> e aver acquisito il beneficio di <strong>alchimia superiore</strong> dell'Abilità <strong>Tecnologie</strong>.</p><hr><p>Quando crei una <strong>pozione</strong> tramite l'<strong>alchimia</strong>, puoi considerare il dado assegnato al <strong>“bersaglio”</strong> come se mostrasse un valore di <strong>13</strong> o <strong>17</strong> (anche se quel dado mostra un numero diverso).</p>"
+   }
+  },
+  "pqT5C8ap91WD7TDf": {
+   "name": "Mietitore di Dolore",
+   "system": {
+    "summary": {
+     "value": "Aumenti la potenza degli incantesimi di Furto."
+    },
+    "description": "<p><strong>Requisiti:</strong> devi aver padroneggiato una o più Classi tra <strong>Entropista</strong> e <strong>Necromante</strong>, e aver appreso gli incantesimi <strong>Furto Spirituale</strong> e <strong>Furto Vitale</strong>.</p><hr><p>Quando lanci gli incantesimi @UUID[Compendium.projectfu.skills.Item.300SqWOqTrc7Qb3L]{Furto Spirituale} o @UUID[Compendium.projectfu.skills.Item.HCknXFHu7q0bJ2Cg]{Furto Vitale}, l'ammontare di Punti Mente o Punti Vita che recuperi è <strong>pari</strong> rispettivamente ai PM o PV persi dal bersaglio (anziché alla loro metà).</p><p>Inoltre, la perdita di Punti Mente causata dagli incantesimi <strong>Furto Spirituale</strong> che lanci aumenta di 5 se sei di <strong>livello 20 o superiore</strong>, oppure di 10 se sei di <strong>livello 40 o superiore</strong>.</p>"
+   },
+   "effects": {
+    "Iwa7YOG1PJYGFKPy": {
+     "name": "Mietitore di Dolore",
+     "description": "<p>Quando lanci gli incantesimi <strong>Furto Spirituale</strong> o <strong>Furto Vitale</strong>, l'ammontare di PM o PV che recuperi è <strong>pari</strong> rispettivamente ai PM o PV persi.</p><p>Inoltre, la perdita di PM causata dagli incantesimi <strong>Furto Spirituale</strong> che lanci aumenta di 5 al <strong>livello 20</strong>, oppure di 10 al <strong>livello 40</strong>.</p>"
+    }
+   }
+  },
+  "C85rsZpRK6htfbv6": {
+   "name": "Trucco del Cacciatore",
+   "system": {
+    "summary": {
+     "value": "Potenzi le trasformazioni delle armi personalizzate."
+    },
+    "description": "<p><strong>Requisiti:</strong> devi aver padroneggiato una o più Classi tra <strong>Tiratore</strong> e <strong>Maestro d’Armi</strong>.</p><hr><p>Quando trasformi un’<strong>arma personalizzata trasformabile</strong> nel tuo turno, scegli <strong>una</strong> opzione:</p><ul><li><p>Se non hai eseguito alcun attacco durante questo turno, il prossimo attacco che esegui con quest’arma durante questo turno infligge 5 danni extra.</p></li><li><p>Se durante questo turno colpisci una o più creature con un attacco che utilizza quest’arma, recuperi 5 Punti Vita e 5 Punti Mente.</p></li></ul><hr><p><strong>Ottieni:</strong> @EFFECT[pfu-hunters-trick-damage] o @EFFECT[pfu-hunters-trick-recover]</p>"
+   }
+  },
+  "0YxqgUTI6wRu7pV8": {
+   "name": "Drago Impalatore",
+   "system": {
+    "summary": {
+     "value": "Usi Cavallo in Carica dopo Fendente Oscuro."
+    },
+    "description": "<p><strong>Requisiti:</strong> devi aver padroneggiato una o più Classi tra <strong>Comandante</strong> e <strong>Lama Oscura</strong>, e acquisito le Abilità <strong>Cavallo in Carica</strong> e <strong>Fendente Oscuro</strong>.</p><hr><p>Quando usi l’Abilità <strong>Fendente Oscuro</strong>, puoi considerare il tuo <strong>Tiro Maggiore</strong> pari a 0 quando calcoli il danno inflitto da questo attacco. Se lo fai, dopo che gli effetti conferiti da <strong>Fendente Oscuro</strong> sono stati risolti, puoi usare immediatamente e gratuitamente l’Abilità <strong>Cavallo in Carica</strong> (pagandone il relativo costo in PM).</p>"
+   }
+  },
+  "LhE2uHqEfh9L179L": {
+   "name": "È Vivo!",
+   "system": {
+    "summary": {
+     "value": "Potenzi i Compagni Fedeli della Specie costrutto."
+    },
+    "description": "<p><strong>Requisiti:</strong> devi aver padroneggiato una o più Classi tra <strong>Artefice</strong> e <strong>Viandante</strong>, e acquisito le Abilità <strong>Compagno Fedele</strong> (Specie <strong>costrutto</strong>) e <strong>Visionario</strong>.</p><hr><p>L’Affinità base del tuo compagno verso il danno da <strong>fulmine</strong> viene sostituita da <strong>Assorbimento</strong>, e i suoi Punti Vita massimi aumentano di un ammontare pari a <strong>【il doppio del tuo Livello Abilità in Visionario】</strong>.</p><p>Quando il tuo compagno infligge danno, se non ha armi equipaggiate, infligge danni extra pari a <strong>【il tuo Livello Abilità in Visionario】</strong>.</p><hr><p><strong>Il compagno ottiene:</strong> @EFFECT[pfu-it-lives-damage] @EFFECT[pfu-it-lives-absorb-hp]</p>"
+   }
+  },
+  "bNl3nhk2ULBwLaE4": {
+   "name": "Come un Libro Aperto",
+   "system": {
+    "summary": {
+     "value": "Ottieni benefici addizionali quando usi con successo Rubaspirito su un nemico."
+    },
+    "description": "<p><strong>Requisiti:</strong> devi aver padroneggiato una o più Classi tra <strong>Esper</strong>, <strong>Sapiente</strong> e <strong>Canaglia</strong>, e acquisito l’Abilità <strong>Rubaspirito</strong>.</p><hr><p>Dopo che hai usato con successo l’Abilità <strong>Rubaspirito</strong> su uno o più nemici, puoi sceglierne uno. Se lo fai, esegui immediatamente e gratuitamente l’azione di <strong>Studio</strong> su quel nemico: considera il Risultato e il Tiro Maggiore di questo Test Aperto pari al Risultato e al Tiro Maggiore del Test che hai effettuato per <strong>Rubaspirito</strong> (non tirare i dadi per questo Test Aperto).</p><p>Quando infliggi danno a un nemico di rango <strong>élite</strong> o <strong>campione</strong>, se durante questa scena gli hai rubato il <strong>tesoro spirituale</strong>, infliggi a quel nemico danni extra pari a <strong>【il tuo Livello Abilità in Rubaspirito】</strong>.</p>"
+   },
+   "effects": {
+    "cqLjEw9l0NJm8VWP": {
+     "name": "Come un Libro Aperto",
+     "system": {
+      "rules": {
+       "elements": {
+        "KrSgX5USBlbKSMow": {
+         "actions": {
+          "rfCqBaeS3t4PJ0Oa": {
+           "message": "<p>Puoi eseguire l’azione di <strong>Studio</strong> su uno dei nemici derubati.</p>"
+          }
+         }
+        }
+       }
+      }
+     },
+     "description": "<p>Dopo che hai usato con successo l’Abilità <strong>Rubaspirito</strong> su uno o più nemici, puoi eseguire immediatamente e gratuitamente l’azione di <strong>Studio</strong> su uno di essi: considera il Risultato e il Tiro Maggiore di questo Test Aperto pari a quelli del Test di <strong>Rubaspirito</strong>.</p>"
+    }
+   }
+  },
+  "DkaqHnTnEw2eMRDa": {
+   "name": "Fendente Infero",
+   "system": {
+    "summary": {
+     "value": "Trasformi Fendente Oscuro in fuoco o ghiaccio."
+    },
+    "description": "<p><strong>Requisiti:</strong> devi aver padroneggiato una o più Classi tra <strong>Lama Oscura</strong>, <strong>Elementalista</strong> e <strong>Pilota</strong>, e acquisito l’Abilità <strong>Fendente Oscuro</strong>.</p><hr><p>Quando usi l’Abilità @UUID[Compendium.projectfu.skills.Item.W5hE9L8x7AsJI7a1]{Fendente Oscuro}, puoi scegliere <strong>fuoco</strong> o <strong>ghiaccio</strong>. Se lo fai, tutto il danno inflitto da questo attacco diventa del tipo scelto anziché da <strong>ombra</strong> (come di consueto, il suo tipo non può cambiare), e ottieni Resistenza al tipo di danno che non hai scelto fino all’inizio del tuo prossimo turno.</p><p>Quando esegui un <strong>attacco gratuito</strong> con un’arma da <strong>mischia</strong> come parte dell’Abilità <strong>Fendente Oscuro</strong>, l’attacco può bersagliare nemici che non sarebbero bersagliabili da attacchi in <strong>mischia</strong>.</p><hr><p><strong>Ottieni:</strong> @EFFECT[pfu-nether-slash-fire-resist] o @EFFECT[pfu-nether-slash-ice-resist]</p>"
+   },
+   "effects": {
+    "GhlfMRLPbvFfYsSe": {
+     "name": "Fendente Infero",
+     "system": {
+      "rules": {
+       "elements": {
+        "V9bQPirBkNCOhBVR": {
+         "actions": {
+          "3Atfvxwmd0FJmkYQ": {
+           "message": "<p>Se hai cambiato il danno in <strong>fuoco</strong> o <strong>ghiaccio</strong>, ottieni Resistenza al tipo di danno che non hai scelto.</p>"
+          }
+         }
+        }
+       }
+      }
+     },
+     "description": "<p>Quando usi l’Abilità <strong>Fendente Oscuro</strong>, puoi scegliere <strong>fuoco</strong> o <strong>ghiaccio</strong>. Se lo fai, tutto il danno inflitto da questo attacco diventa del tipo scelto anziché da <strong>ombra</strong>, e ottieni Resistenza al tipo di danno che non hai scelto fino all’inizio del tuo prossimo turno.</p>"
+    }
+   }
+  },
+  "sD7qYF2LZhxfHJ8P": {
+   "name": "Maestria degli Ofuda",
+   "system": {
+    "summary": {
+     "value": "Usi Punti Mente anziché Punti Inventario per creare simboli durante i conflitti."
+    },
+    "description": "<p><strong>Requisiti:</strong> devi aver padroneggiato una o più Classi tra <strong>Arcanista</strong>, <strong>Mercante</strong>, <strong>Simbolista</strong> e <strong>Spiritista</strong>, e acquisito l’Abilità <strong>Simbolismo</strong>.</p><hr><p>Quando usi l’Abilità <strong>Simbolismo</strong> durante un conflitto, puoi spendere 20 Punti Mente per ignorare il normale costo in Punti Inventario dell’Abilità.</p><p>Quando esegui un <strong>attacco gratuito</strong> con un’arma da <strong>mischia</strong> come parte dell’Abilità <strong>Simbolismo</strong>, l’attacco può bersagliare nemici che non sarebbero bersagliabili da attacchi in <strong>mischia</strong>.</p>"
+   }
+  },
+  "jHa5MjZpLP8OLSK9": {
+   "name": "Fagomagus",
+   "system": {
+    "summary": {
+     "value": "Divori la magia presente sui tuoi nemici."
+    },
+    "description": "<p><strong>Requisiti:</strong> devi aver padroneggiato una o più Classi tra <strong>Chimerista</strong>, <strong>Entropista</strong>, <strong>Gourmet</strong> e <strong>Mutante</strong>.</p><hr><p>Quando lanci l’incantesimo @UUID[Compendium.projectfu.skills.Item.6QG5ZZgRs4xnxlVl]{Antimagia}, il suo costo in <strong>PM</strong> diventa “10 × B” e il suo <strong>bersaglio</strong> diventa “Fino a tre creature”.</p><p>Quando fai sì che uno o più nemici smettano di essere sotto l’effetto di uno o più incantesimi con <strong>durata</strong> “Scena”, scegli <strong>una</strong> opzione:</p><ul><li><p>Recuperi 20 Punti Mente per ogni incantesimo diverso i cui effetti sono terminati in questo modo su almeno uno di quei nemici.</p></li><li><p>Per ogni incantesimo diverso i cui effetti sono terminati in questo modo su almeno uno di quei nemici, applica su te stesso una copia di quell’incantesimo (se l’incantesimo prevedeva delle scelte al momento del lancio, devi mantenere le stesse scelte fatte per quel lancio). Questo effetto di copia non richiede azioni, Punti Mente o Test, e non è considerato “lanciare un incantesimo”.</p></li></ul><hr><p><strong>Ottieni:</strong> @GAIN[20 mp]</p>"
+   }
+  },
+  "rbs7azAWkb9MwSXi": {
+   "name": "Pulsare dei Vermi",
+   "system": {
+    "summary": {
+     "value": "I Punti Sepolcro modificano le tue Affinità."
+    },
+    "description": "<p><strong>Requisiti</strong>: devi aver padroneggiato la Classe <strong>Necromante</strong>.</p><hr><p>Finché hai <strong>almeno 1 Punto Sepolcro</strong>, ottieni Immunità ai danni da <strong>ombra</strong> e da <strong>veleno</strong>, Resistenza ai danni <strong>fisici</strong> e Vulnerabilità ai danni da <strong>luce</strong>. Queste Affinità hanno la precedenza su qualsiasi altro effetto e non possono essere alterate <strong>in alcun modo</strong> finché hai almeno 1 Punto Sepolcro.</p><hr><p><strong>Ottieni:</strong> @EFFECT[pfu-pulse-of-the-maggots]</p>"
+   }
+  },
+  "Kmi7x2TlUpzKg2LL": {
+   "name": "Impatto Distruttivo (Variante)",
+   "system": {
+    "description": "<p><strong>Requisiti:</strong> devi aver padroneggiato una o più Classi tra <strong>Lama Oscura</strong>, <strong>Furia</strong> e <strong>Maestro d’Armi</strong>.</p><hr><p>Quando usi l’Abilità @UUID[Compendium.projectfu.skills.Item.TWSAdHCgimWCOOOu]{Breccia (Variante)}, se attacchi con un’<strong>arma da mischia </strong>appartenente alla Categoria <strong>pesante</strong>, puoi considerare il tuo Livello Abilità in @UUID[Compendium.projectfu.skills.Item.TWSAdHCgimWCOOOu]{Breccia (Variante)} superiore di 2 punti (fino a un Livello Abilità massimo di 5).</p>",
+    "summary": {
+     "value": "Breccia infligge più danno con le armi pesanti."
+    }
+   }
+  },
+  "gnyG5SfCFuw0whnu": {
+   "name": "Radici Simbiotiche",
+   "system": {
+    "summary": {
+     "value": "Condividi la tua forza con i Compagni Fedeli della Specie pianta."
+    },
+    "description": "<p><strong>Requisiti:</strong> devi aver padroneggiato una o più Classi tra <strong>Chimerista</strong>, <strong>Floralista</strong>, <strong>Mutante</strong> e <strong>Viandante</strong>, e aver acquisito l’Abilità <strong>Compagno Fedele</strong> (Specie <strong>costrutto</strong>).</p><hr><p>Quando recuperi Punti Vita, puoi scegliere di recuperarne soltanto la <strong>metà</strong>; se lo fai, il tuo compagno recupera altrettanti Punti Vita.</p><p>Al termine del tuo turno durante un conflitto, se i Punti Vita attuali del tuo compagno sono <strong>pari o superiori</strong> ai suoi Punti Vita massimi e il tuo compagno non ha eseguito azioni o attacchi durante questo turno, puoi far eseguire al tuo compagno un <strong>attacco gratuito</strong> con uno dei suoi attacchi base.</p>"
+   }
+  },
+  "F663zXMwqDGSCfOp": {
+   "name": "Voce Stregata",
+   "system": {
+    "summary": {
+     "value": "Attiri gli attacchi nemici usando Condanna o i versi"
+    },
+    "description": "<p><strong>Requisiti:</strong> devi aver padroneggiato una o più Classi tra <strong>Cantore</strong> e <strong>Oratore</strong>.</p><hr><p>Dopo che hai cantato un <strong>verso inquietante</strong>, oppure dopo che hai avuto successo in un Test Contrapposto per la tua Abilità <strong>Condanna</strong>, puoi scegliere un nemico tra i bersagli di quel <strong>verso</strong> o di quell’Abilità.</p><p>Se lo fai, scegli uno status che quel nemico sta attualmente subendo: quel nemico diventa <strong>stregato</strong> fino all’inizio del tuo prossimo turno o finché non guarisce dallo status scelto. I nemici che hai <strong>stregato</strong> devono includerti tra i bersagli dei loro attacchi e incantesimi offensivi (@ICON[offensive]), se possibile.</p>"
+   }
+  }
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "label": "Consumabili",
+ "folders": {
+  "Alchemy": "Alchimia",
+  "Infusion": "Infusione",
+  "Items": "Oggetti",
+  "Magicannon": "Magicannone",
+  "Magisphere": "Magisfera",
+  "Tinkerer Only": "Solo Artefice"
+ },
+ "entries": {}
+}

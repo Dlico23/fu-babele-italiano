@@ -1,0 +1,9 @@
+{
+ "label": "Equipaggiamento Base",
+ "folders": {
+  "Armor": "Armature",
+  "Shields": "Scudi",
+  "Weapons": "Armi"
+ },
+ "entries": {}
+}

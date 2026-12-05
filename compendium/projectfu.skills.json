@@ -1,0 +1,317 @@
+{
+ "label": "Abilità delle Classi",
+ "folders": {
+  "Ace of Cards": "Asso di Carte",
+  "Arcane Whispers": "Sussurri Arcani",
+  "Arcanist": "Arcanista",
+  "Chanter": "Cantore",
+  "Chimerist": "Chimerista",
+  "Class Features": "Abilità di Classe",
+  "Commander": "Comandante",
+  "Dancer": "Danzatore",
+  "Darkblade": "Lama Oscura",
+  "Elementalist": "Elementalista",
+  "Entropist": "Entropista",
+  "Esper": "Esper",
+  "Floralist": "Floralista",
+  "Fury": "Furia",
+  "Gifts": "Doni",
+  "Gourmet": "Gourmet",
+  "Guardian": "Guardiano",
+  "Ingredients": "Ingredienti",
+  "Invoker": "Invocatore",
+  "Keys": "Chiavi",
+  "Loremaster": "Sapiente",
+  "Magiseeds": "Magisemi",
+  "Merchant": "Mercante",
+  "Mutant": "Mutante",
+  "Necromancer": "Necromante",
+  "Orator": "Oratore",
+  "Pilot": "Pilota",
+  "Rogue": "Canaglia",
+  "Sharpshooter": "Tiratore",
+  "Spells": "Incantesimi",
+  "Spiritist": "Spiritista",
+  "Symbolist": "Simbolista",
+  "Therioforms": "Terioforme",
+  "Tinkerer": "Artefice",
+  "Tones": "Toni",
+  "Wayfarer": "Viandante",
+  "Weaponmaster": "Maestro d'Armi"
+ },
+ "entries": {
+  "C5Gi6kQzgzU9b2vS": {
+   "system": {
+    "summary": {
+     "value": "Protettrice degli speziali e maestra delle arti purificatrici."
+    },
+    "data": {
+     "merge": "<h3>Favore dell’Erborista</h3><p>Quando evochi questo Arcanum, ottieni <strong>3 Punti Medicina</strong>. Quando questo Arcanum viene congedato, perdi tutti i <strong>Punti Medicina</strong>.</p><p>Una volta per turno durante un conflitto, puoi eseguire l’azione di <strong>Abilità</strong> e spendere <strong>1 Punto Medicina</strong> per scegliere un alleato a te visibile. Se lo fai, quell’alleato recupera un ammontare di Punti Vita pari al tuo valore di <strong>Crisi</strong> e guarisce da un singolo status a tua scelta.</p><hr><p><strong>Ottieni:</strong> @PROGRESS[medicine-points update 3]{Ottieni 3 Punti Medicina}</p><p><strong>Spendi:</strong> @PROGRESS[medicine-points update -1]{Spendi 1 Punto Medicina}<br><strong>Il bersaglio recupera:</strong> @GAIN[floor($mhp/2) hp]{PV pari alla tua Crisi}</p>",
+     "dismiss": "<h3>Radici Purificatrici</h3><p>Infliggi 20 danni da <strong>terra</strong> a ciascun nemico a te visibile, oppure 30 danni da <strong>terra</strong> se non ti restava <strong>alcun Punto Medicina</strong> quando congedi questo Arcanum. Poi, se uno o più nemici che hanno perso Punti Vita in questo modo sono influenzati da uno o più incantesimi con <strong>durata</strong> “Scena”, smettono di essere influenzati da quegli incantesimi.</p><hr><p><strong>I nemici subiscono:</strong> @DMG[&step(20,30,40)+10*(1-min(1,&cs('medicine-points'))) earth]{20/30 Terra}<br><strong>Perdi:</strong> @PROGRESS[medicine-points reset]{Perdi tutti i Punti Medicina}</p>",
+     "domains": "esorcismo, guarigione, piante"
+    }
+   },
+   "effects": {
+    "d8BnPIG5Md80ijf8": {
+     "name": "Fusione: Airmid",
+     "description": "<p>Sei fuso con <strong>Airmid</strong>. Questo effetto tiene traccia dei tuoi <strong>Punti Medicina</strong>.</p>"
+    }
+   }
+  },
+  "ZMkAsaD2ekMizlYg": {
+   "system": {
+    "summary": {
+     "value": "La tigre bianca dell’Ovest, che regna sulla battaglia e sulle bestie."
+    },
+    "data": {
+     "merge": "<h3>Presenza della Grande Tigre</h3><p>Quando infliggi danno, puoi cambiarne il tipo in <strong>aria</strong> o <strong>fisico</strong>.</p><p>Quando infliggi danno per la prima volta nel tuo turno durante un conflitto, a patto che quel danno sia da <strong>aria</strong> o <strong>fisico</strong> e il tuo punteggio di Difesa sia pari o superiore a 12, infliggi 5 danni extra e quel danno ignora le Resistenze.</p><hr><p><strong>Ottieni a inizio turno (se la DIF è 12+):</strong> @EFFECT[pfu-baihu-damage]</p>",
+     "dismiss": "<h3>Vento e Acciaio</h3><p>Scegli un’opzione:</p><ul><li><p>Infliggi 30 danni da <strong>aria</strong> a ciascun nemico a te visibile.</p></li><li><p>Fino al termine della scena attuale, tu e ciascun alleato presente in scena potete considerare il vostro punteggio di Difesa pari a 12 (potete usare il punteggio normale se migliore). Questo punteggio aumenta a 13 se sei di <strong>livello 20 o superiore</strong>, oppure a 14 se sei di <strong>livello 40 o superiore</strong>.</p></li></ul><hr><p><strong>I nemici subiscono:</strong> @DMG[&step(30,40,50) air]{Danni da Aria}<strong><br>Tu e gli alleati ottenete:</strong> @EFFECT[pfu-baihu-defense]</p>",
+     "domains": "bestie, metallo, vento"
+    }
+   },
+   "effects": {
+    "2ly3Kc201vd0j6ly": {
+     "name": "Fusione: Baihu",
+     "description": "<p>Sei fuso con <strong>Baihu</strong>. Quando infliggi danno, puoi cambiarne il tipo in <strong>aria</strong> o <strong>fisico</strong>.</p>"
+    }
+   }
+  },
+  "VligC3jj4sOcvP0a": {
+   "name": "Damocle",
+   "system": {
+    "summary": {
+     "value": "La spada spettrale, sospesa sopra i tiranni."
+    },
+    "data": {
+     "merge": "<h3>Giudizio Incombente</h3><p>Ottieni Resistenza al danno da <strong>ombra</strong> e <strong>luce</strong>.</p><p>Una volta per turno durante un conflitto, puoi eseguire l’azione di <strong>Abilità</strong> per scegliere un nemico a te visibile e un’azione tra le seguenti: <strong>Attacco</strong>, <strong>Guardia</strong>, <strong>Obiettivo</strong> e <strong>Incantesimo</strong>. Se lo fai, fino all’inizio del tuo prossimo turno quel nemico perde 10 Punti Vita ogni volta che esegue l’azione scelta (dopo che l’azione è stata risolta). Questo ammontare aumenta a 20 Punti Vita se sei di <strong>livello 30 o superiore</strong>.</p><hr><p><strong>Il nemico ottiene:</strong> @EFFECT[pfu-damocles-forbid-attack], @EFFECT[pfu-damocles-forbid-guard], @EFFECT[pfu-damocles-forbid-objective] oppure @EFFECT[pfu-damocles-forbid-spell]<br><strong>Il nemico perde:</strong> @LOSS[10+10*floor($cl/30) hp]{10/20 PV}</p>",
+     "dismiss": "<h3>Pioggia di Spade</h3><p>Infliggi 30 danni da <strong>luce</strong> a ciascun nemico a te visibile. Ciascuna creatura che perde Punti Vita a causa di questo danno subisce lo status <strong>scosso</strong>.</p><hr><p><strong>I nemici subiscono:</strong> @DMG[&step(30,40,50) light]{Danni da Luce} @EFFECT[shaken]</p>",
+     "domains": "terrore, esitazione, punizione"
+    }
+   },
+   "effects": {
+    "aGkCUmeeN5hbAErz": {
+     "name": "Fusione: Damocles",
+     "description": "<p>Sei fuso con <strong>Damocle</strong>. Ottieni Resistenza al danno da <strong>ombra</strong> e <strong>luce</strong>.</p>"
+    }
+   }
+  },
+  "6Ni4vBwTODsXnc1A": {
+   "system": {
+    "summary": {
+     "value": "L’invulnerabile drago ctonio, custode di tesori leggendari."
+    },
+    "data": {
+     "merge": "<h3>Scaglie del Sovrano Ardente</h3><p>Ottieni Resistenza al danno da <strong>fuoco</strong>. Inoltre, finché <strong>non sei in Crisi</strong>, ottieni anche Resistenza al danno <strong>fisico</strong>.</p><p>Tutto il danno che infliggi diventa da <strong>fuoco</strong>, non può cambiare tipo e ignora le Resistenze; finché sei in <strong>Crisi</strong>, ignora anche le Immunità.</p><p>Quando infliggi danno a <strong>una sola creatura</strong> con un incantesimo, infliggi 10 danni extra.</p>",
+     "dismiss": "<h3>Oro Fuso</h3><p>Infliggi 20 danni da <strong>fuoco</strong> a ciascun nemico a te visibile, oppure 30 danni da <strong>fuoco</strong> se sei in <strong>Crisi</strong>; questi danni ignorano Immunità e Resistenze. Poi, tu e ciascun alleato presente in scena recuperate 2 Punti Inventario per ogni nemico ridotto a 0 Punti Vita da questi danni.</p><hr><p><strong>I nemici subiscono:</strong> @DMG[&step(20,30,40)+10*(1-min(1,floor(max($hp-1,0)/floor($mhp/2)))) fire|ingore-resistances,ignore-immunities|]{20/30 Fuoco}<br><strong>Tu e gli alleati ottenete:</strong> @GAIN[2 ip]</p>",
+     "domains": "fuoco, protezione, ricchezza"
+    }
+   },
+   "effects": {
+    "gFfMU4BZLVd8VB25": {
+     "name": "Fusione: Fafnir",
+     "description": "<p>Sei fuso con <strong>Fafnir</strong>. Ottieni Resistenza al danno da <strong>fuoco</strong>. Tutto il danno che infliggi diventa da <strong>fuoco</strong>, non può cambiare tipo e ignora le Resistenze; finché sei in <strong>Crisi</strong>, ignora anche le Immunità. Quando infliggi danno a <strong>una sola creatura</strong> con un incantesimo, infliggi 10 danni extra.</p>"
+    },
+    "G092PJOqVIIDIBzy": {
+     "name": "Fafnir (Stabile)",
+     "description": "<p>Finché <strong>non sei in Crisi</strong> e sei fuso con <strong>Fafnir</strong>, ottieni Resistenza al danno <strong>fisico</strong>.</p>"
+    }
+   }
+  },
+  "ZWCPjjDOViHlvgEc": {
+   "system": {
+    "summary": {
+     "value": "I corvi gemelli, messaggeri e spie degli dèi."
+    },
+    "data": {
+     "merge": "<h3>Messaggeri Alati</h3><p>Ottieni Resistenza ai danni da <strong>aria</strong> e da <strong>fulmine</strong>, e sei immune allo status <strong>confuso</strong>.</p><p>Al termine del tuo turno durante un conflitto, puoi scegliere una creatura a te visibile. Se lo fai, scegli un’opzione: il Game Master rivela uno dei <strong>Tratti</strong> di quella creatura; <strong>oppure</strong> il Game Master rivela l’Affinità di quella creatura a un tipo di danno a tua scelta.</p>",
+     "dismiss": "<h3>Gemelli della Tempesta</h3><p>Scegli <strong>aria</strong> o <strong>fulmine</strong>. Infliggi 20 danni del tipo scelto a una creatura a te visibile; poi, infliggi 20 danni dell’altro tipo a una creatura a te visibile (la stessa o un’altra). I danni inflitti da questo effetto ignorano le Resistenze, e ignorano le Immunità di qualsiasi creatura di cui conosci <strong>due o più Tratti</strong>.</p><hr><p><strong>Il nemico subisce:</strong> @DMG[&step(20,30,40) air]{Danni da Aria}<br><strong>Il nemico subisce:</strong> @DMG[&step(20,30,40) bolt]{Danni da Fulmine}</p>",
+     "domains": "conoscenza, memoria, tempeste"
+    }
+   },
+   "effects": {
+    "OW2Ax0jfunB2taju": {
+     "name": "Fusione: Huginn e Muninn",
+     "description": "<p>Sei fuso con <strong>Huginn &amp; Muninn</strong>. Ottieni Resistenza ai danni da <strong>aria</strong> e da <strong>fulmine</strong>, e sei immune allo status <strong>confuso</strong>.</p>"
+    }
+   }
+  },
+  "Sfsuz6nJWErVBvg8": {
+   "system": {
+    "summary": {
+     "value": "Lo spirito in lacrime che piange i caduti in battaglia."
+    },
+    "data": {
+     "merge": "<h3>Fiori Scarlatti</h3><p>Se hai acquisito l’Abilità <strong>Contrattacco</strong>, essa si applica anche agli attacchi <strong>a distanza</strong> nemici.</p><p>Durante le scene di conflitto, finché sei <strong>fuso</strong> con questo Arcanum e <strong>non è il tuo turno</strong>, i tuoi attacchi infliggono 5 danni extra, oppure 10 danni extra se sei anche in <strong>Crisi</strong>.</p><hr><p><strong>Ottieni (fuori dal tuo turno):</strong> @EFFECT[pfu-lady-higanbana-damage]</p>",
+     "dismiss": "<h3>Sudario Sepolcrale</h3><p>Infliggi 40 danni da <strong>ombra</strong> a una creatura a te visibile; i danni inflitti da questo effetto ignorano Immunità e Resistenze. Se una creatura perde Punti Vita in questo modo, non può recuperare Punti Vita fino all’inizio del tuo prossimo turno.</p><hr><p><strong>Il nemico subisce:</strong> @DMG[&step(40,50,60) dark|ignore-resistances,ignore-immunities|]{Danni da Ombra} @EFFECT[pfu-lady-higanbana-no-hp-recovery]</p>",
+     "domains": "morte, isolamento, malinconia"
+    }
+   },
+   "effects": {
+    "b2CjNGjW8t839w31": {
+     "name": "Fusione: Lady Higanbana",
+     "description": "<p>Sei fuso con <strong>Lady Higanbana</strong>.</p>"
+    }
+   }
+  },
+  "1ZMtdobRdrdMZLjL": {
+   "system": {
+    "summary": {
+     "value": "L’eterno sorridente patrono dei giocatori d’azzardo."
+    },
+    "data": {
+     "merge": "<h3>Zampata</h3><p>Dopo aver tirato i dadi di un Test di Magia o di un Test di Precisione, puoi scegliere uno dei numeri mostrati da quei dadi: quel numero diventa il tuo <strong>nyumero miaogico</strong> e sostituisce qualsiasi <strong>nyumero miaogico</strong> ottenuto in precedenza.</p><p>Dopo che una creatura a te visibile ha tirato i dadi di un Test, se hai un <strong>nyumero miaogico</strong>, puoi consumarlo per sostituire il numero mostrato da uno di quei dadi con quel numero. Non puoi usare questo effetto su un Test che ha generato un <strong>nyumero miaogico</strong>, e non puoi generare un <strong>nyumero miaogico</strong> con un Test su cui hai usato questo effetto.</p><p>Quando questo Arcanum viene <strong>congedato</strong>, se hai un <strong>nyumero miaogico</strong>, lo perdi.</p>",
+     "dismiss": "<h3>Cascata di Monete</h3><p>Infliggi 30 danni <strong>fisici</strong> a ciascun nemico a te visibile. Se hai perso un <strong>nyumero miaogico</strong> congedando questo Arcanum, il tipo di questo danno cambia in base al numero perso: <strong>aria</strong> (1 e 6), <strong>fulmine</strong> (2 e 7), <strong>fuoco</strong> (3 e 8), <strong>ghiaccio</strong> (4 e 9), <strong>terra</strong> (5 e 10), <strong>ombra</strong> (11 o superiore).</p><hr><p><strong>I nemici subiscono:</strong> @DMG[&step(30,40,50) physical]{Danni Fisici}, @DMG[&step(30,40,50) air]{Danni da Aria}, @DMG[&step(30,40,50) bolt]{Danni da Fulmine}, @DMG[&step(30,40,50) fire]{Danni da Fuoco}, @DMG[&step(30,40,50) ice]{Danni da Ghiaccio}, @DMG[&step(30,40,50) earth]{Danni da Terra} oppure @DMG[&step(30,40,50) dark]{Danni da Ombra}</p>",
+     "domains": "coincidenze, prosperità, imprevisti"
+    }
+   },
+   "effects": {
+    "LCM9ynAklI91n6IG": {
+     "name": "Fusione: Maneki-Neko",
+     "description": "<p>Sei fuso con <strong>Maneki-Neko</strong>. Puoi usare questo effetto per tenere traccia del tuo <strong>nyumero miaogico</strong>.</p>"
+    }
+   }
+  },
+  "d1LEGde56neUIAeZ": {
+   "system": {
+    "summary": {
+     "value": "Il più coraggioso e leale tra i celestiali caduti."
+    },
+    "data": {
+     "merge": "<h3>Artigli Glifici</h3><p>Sei immune agli status <strong>scosso</strong> e <strong>debole</strong>.</p><p>Una volta per turno durante un conflitto, puoi eseguire l’azione di <strong>Abilità</strong> per infliggere un ammontare di danni <strong>fisici</strong> pari a <strong>【10 + il doppio del numero di Abilità Eroiche che hai acquisito】</strong> a ciascuno di un massimo di due nemici a te visibili. Se lo fai e almeno uno di quei nemici perde Punti Vita a causa di questo danno, ottieni <strong>1 Punto Glifo</strong>.</p><p>Quando questo Arcanum viene congedato, perdi tutti i <strong>Punti Glifo</strong>.</p><hr><p><strong>I nemici subiscono:</strong> @DMG[10+2*$mcc physical]{Danni Fisici}<br><strong>Ottieni:</strong> @PROGRESS[glyph-points update 1]{Ottieni 1 Punto Glifo}</p>",
+     "dismiss": "<h3>Sigillo di Fuoco</h3><p>Infliggi 30 danni da <strong>fuoco</strong> a un nemico a te visibile; questo danno ignora Immunità e Resistenze. Se hai perso <strong>3 o più Punti Glifo</strong> congedando questo Arcanum, scegli un’opzione per questo effetto:</p><ul><li><p>Infligge 10 danni extra.</p></li><li><p>Infligge danno a ciascuno di un massimo di due nemici a te visibili (anziché a un solo nemico).</p></li></ul><hr><p><strong>Il nemico subisce:</strong> @DMG[&step(30,40,50) fire]{30 Fuoco} oppure @DMG[&step(40,50,60) fire]{40 Fuoco}<br><strong>Perdi:</strong> @PROGRESS[glyph-points reset]{Perdi tutti i Punti Glifo}</p>",
+     "domains": "fuoco, lealtà, vigore"
+    }
+   },
+   "effects": {
+    "0xSgaEtRg8TbPXm9": {
+     "name": "Fusione: Marchosias",
+     "description": "<p>Sei fuso con <strong>Marchosias</strong>. Sei immune agli status <strong>scosso</strong> e <strong>debole</strong>.</p>"
+    }
+   }
+  },
+  "DZLOjMQSHt5LB5Vf": {
+   "system": {
+    "summary": {
+     "value": "La potente regina delle streghe, maestra delle arti oscure."
+    },
+    "data": {
+     "merge": "<h3>Danza Inquietante</h3><p>Dopo che tu e/o uno o più alleati a te visibili avete perso Punti Vita, ottieni <strong>1 Punto Stregoneria</strong>.</p><p>Tutto il danno che infliggi diventa da <strong>veleno</strong>, non può cambiare tipo e infliggi danni extra pari ai tuoi <strong>Punti Stregoneria</strong> attuali.</p><p>Quando questo Arcanum viene congedato, perdi tutti i <strong>Punti Stregoneria</strong>.</p><hr><p><strong>Ottieni:</strong> @PROGRESS[sorcery-points update 1]{Ottieni 1 Punto Stregoneria}</p>",
+     "dismiss": "<h3>Banchetto di Corpo e Anima</h3><p>Infliggi un ammontare di danni da <strong>veleno</strong> pari a <strong>【i Punti Stregoneria che hai perso congedando questo Arcanum, moltiplicati per 5】</strong> a un nemico a te visibile. Se questo danno riduce quel nemico a 0 Punti Vita, tu e ciascun alleato a te visibile recuperate un ammontare di PV e PM pari al punteggio di <strong>Crisi</strong> di quel nemico.</p><hr><p><strong>Il nemico subisce:</strong> @DMG[&cs('sorcery-points')*5+&step(0,10,20) poison]{Danni da Veleno}<br><strong>Perdi:</strong> @PROGRESS[sorcery-points reset]{Perdi tutti i Punti Stregoneria}</p>",
+     "domains": "medicina, veleni, stregoneria"
+    }
+   },
+   "effects": {
+    "9XOwPkH8iMwzwwfN": {
+     "name": "Fusione: Rangda",
+     "description": "<p>Sei fuso con <strong>Rangda</strong>. Tutto il danno che infliggi diventa da <strong>veleno</strong>, non può cambiare tipo e infliggi danni extra pari ai tuoi <strong>Punti Stregoneria</strong> attuali.</p>"
+    }
+   }
+  },
+  "29oLW7n3OmgpzURY": {
+   "system": {
+    "summary": {
+     "value": "La Madre dei Draghi, sovrana degli oceani e dei serpenti."
+    },
+    "data": {
+     "merge": "<h3>Serpente Supremo</h3><p>Ottieni Resistenza al danno da <strong>ghiaccio</strong>.</p><p>Quando infliggi danno, se quel danno è da <strong>ghiaccio</strong>, infliggi 5 danni extra e tutto quel danno ignora le Resistenze.</p><p>Una volta per turno durante un conflitto, puoi eseguire l’azione di <strong>Abilità</strong> per eseguire un <strong>attacco gratuito</strong> con un’arma che hai equipaggiato. Se lo fai, tutto il danno inflitto dall’attacco diventa da <strong>ghiaccio</strong>, il suo tipo non può cambiare e ciascuna creatura che perde Punti Vita a causa di esso subisce lo status <strong>lento</strong>.</p><hr><p><strong>Il nemico subisce:</strong> @EFFECT[slow]</p>",
+     "dismiss": "<h3>Maree di un Oceano Infinito</h3><p>Scegli un’opzione:</p><ul><li><p>Riempi 2 sezioni di ogni Orologio presente nella scena.</p></li><li><p>Svuota 2 sezioni di ogni Orologio presente nella scena.</p></li><li><p>Costringi ogni nemico di rango <strong>soldato</strong> presente nella scena che sia in <strong>Crisi</strong> e <strong>non sia un Cattivo</strong> a lasciare immediatamente la scena.</p></li></ul><p>Dopo che hai usato una qualsiasi delle sue opzioni, questo effetto di <strong>congedo</strong> non è più disponibile fino all’alba successiva.</p>",
+     "domains": "caos, acqua salata, serpenti"
+    }
+   },
+   "effects": {
+    "i61oDu3JjfmpbTYC": {
+     "name": "Fusione: Tiamat",
+     "description": "<p>Sei fuso con <strong>Tiamat</strong>. Ottieni Resistenza al danno da <strong>ghiaccio</strong>. Quando infliggi danno, se quel danno è da <strong>ghiaccio</strong>, infliggi 5 danni extra e tutto quel danno ignora le Resistenze.</p>"
+    }
+   }
+  },
+  "3sVl3ptIk4SW0zUo": {
+   "name": "[Handout: Elenco dei Sussurri Arcani]",
+   "system": {
+    "description": "<table><tbody><tr><td rowspan=\"2\" data-colwidth=\"51\" style=\"width:100px\"><img src=\"icons/magic/nature/elemental-plant-humanoid.webp\"></td><td><p>@UUID[Compendium.projectfu.skills.Item.C5Gi6kQzgzU9b2vS]{Airmid}</p></td></tr><tr><td><p><em>Protettrice degli speziali e maestra delle arti purificatrici.</em></p></td></tr><tr><td data-colwidth=\"51\"><p></p></td><td><p><strong>Domini:</strong> esorcismo, guarigione, piante</p></td></tr><tr><td data-colwidth=\"51\"><p><strong>Fusione</strong></p></td><td><p><strong>Favore dell’Erborista</strong></p></td></tr><tr><td colspan=\"2\" data-colwidth=\"51,0\"><p>Quando evochi questo Arcanum, ottieni <strong>3 Punti Medicina</strong>. Quando questo Arcanum viene congedato, perdi tutti i <strong>Punti Medicina</strong>.</p><p>Una volta per turno durante un conflitto, puoi eseguire l’azione di <strong>Abilità</strong> e spendere <strong>1 Punto Medicina</strong> per scegliere un alleato a te visibile. Se lo fai, quell’alleato recupera un ammontare di Punti Vita pari al tuo punteggio di <strong>Crisi</strong> e guarisce da un singolo status a tua scelta.</p></td></tr><tr><td data-colwidth=\"51\"><p><strong>Congedo</strong></p></td><td><p><strong>Radici Purificatrici</strong></p></td></tr><tr><td colspan=\"2\" data-colwidth=\"51,0\"><p>Infliggi 20 danni da <strong>terra</strong> a ciascun nemico a te visibile, oppure 30 danni da <strong>terra</strong> se non ti restava <strong>alcun Punto Medicina</strong> quando hai congedato questo Arcanum. Poi, se uno o più nemici che hanno perso Punti Vita in questo modo sono sotto l’effetto di uno o più incantesimi con <strong>durata</strong> “Scena”, smettono di essere sotto l’effetto di quegli incantesimi.</p></td></tr></tbody></table><p></p><p></p><table><tbody><tr><td rowspan=\"2\" data-colwidth=\"51\" style=\"width:100px\"><img src=\"icons/creatures/abilities/cougar-pounce-stalk-black.webp\"></td><td><p>@UUID[Compendium.projectfu.skills.Item.ZMkAsaD2ekMizlYg]{Baihu}</p></td></tr><tr><td><p><em>La tigre bianca dell’Ovest, sovrana della battaglia e delle bestie.</em></p></td></tr><tr><td data-colwidth=\"51\"><p></p></td><td><p><strong>Domini:</strong> bestie, metallo, vento</p></td></tr><tr><td data-colwidth=\"51\"><p><strong>Fusione</strong></p></td><td><p><strong>Presenza della Grande Tigre</strong></p></td></tr><tr><td colspan=\"2\" data-colwidth=\"51,0\"><p>Quando infliggi danno, puoi cambiarne il tipo in <strong>aria</strong> o <strong>fisico</strong>.</p><p>Quando infliggi danno per la prima volta nel tuo turno durante un conflitto, purché quel danno sia da <strong>aria</strong> o <strong>fisico</strong> e il tuo punteggio di Difesa sia pari o superiore a 12, infliggi 5 danni extra e quel danno ignora le Resistenze.</p></td></tr><tr><td data-colwidth=\"51\"><p><strong>Congedo</strong></p></td><td><p><strong>Vento e Acciaio</strong></p></td></tr><tr><td colspan=\"2\" data-colwidth=\"51,0\"><p>Scegli un’opzione:</p><ul><li><p>Infliggi 30 danni da <strong>aria</strong> a ciascun nemico a te visibile.</p></li><li><p>Fino al termine della scena corrente, tu e ciascun alleato presente in scena potete considerare il vostro punteggio di Difesa pari a 12 (potete usare il punteggio normale, se migliore). Questo punteggio aumenta a 13 se sei di <strong>livello 20 o superiore</strong>, oppure a 14 se sei di <strong>livello 40 o superiore</strong>.</p></li></ul></td></tr></tbody></table><p></p><p></p><table><tbody><tr><td rowspan=\"2\" data-colwidth=\"51\" style=\"width:100px\"><img src=\"icons/skills/melee/sword-twirl-orange.webp\"></td><td><p>@UUID[Compendium.projectfu.skills.Item.VligC3jj4sOcvP0a]{Damocle}</p></td></tr><tr><td><p><em>La spada spettrale che incombe sui tiranni.</em></p></td></tr><tr><td data-colwidth=\"51\"><p></p></td><td><p><strong>Domini:</strong> terrore, esitazione, punizione</p></td></tr><tr><td data-colwidth=\"51\"><p><strong>Fusione</strong></p></td><td><p><strong>Giudizio Incombente</strong></p></td></tr><tr><td colspan=\"2\" data-colwidth=\"51,0\"><p>Ottieni Resistenza al danno da <strong>ombra</strong> e da <strong>luce</strong>.</p><p>Una volta per turno durante un conflitto, puoi eseguire l’azione di <strong>Abilità</strong> per scegliere un nemico a te visibile e scegliere un’azione tra le seguenti: <strong>Attacco</strong>, <strong>Guardia</strong>, <strong>Obiettivo</strong> e <strong>Incantesimo</strong>. Se lo fai, fino all’inizio del tuo prossimo turno quel nemico perde 10 Punti Vita ogni volta che esegue l’azione scelta (dopo che l’azione è stata risolta). Questo ammontare aumenta a 20 Punti Vita se sei di <strong>livello 30 o superiore</strong>.</p></td></tr><tr><td data-colwidth=\"51\"><p><strong>Congedo</strong></p></td><td><p><strong>Pioggia di Spade</strong></p></td></tr><tr><td colspan=\"2\" data-colwidth=\"51,0\"><p>Infliggi 30 danni da <strong>luce</strong> a ciascun nemico a te visibile. Ciascuna creatura che perde Punti Vita a causa di questo danno subisce lo status <strong>scosso</strong>.</p></td></tr></tbody></table><p></p><p></p><table><tbody><tr><td rowspan=\"2\" data-colwidth=\"51\" style=\"width:100px\"><img src=\"icons/creatures/abilities/dragon-fire-breath-orange.webp\"></td><td><p>@UUID[Compendium.projectfu.skills.Item.6Ni4vBwTODsXnc1A]{Fafnir}</p></td></tr><tr><td><p><em>L’invulnerabile drago ctonio, custode di tesori leggendari.</em></p></td></tr><tr><td data-colwidth=\"51\"><p></p></td><td><p><strong>Domini:</strong> fuoco, protezione, ricchezza</p></td></tr><tr><td data-colwidth=\"51\"><p><strong>Fusione</strong></p></td><td><p><strong>Scaglie del Sovrano Ardente</strong></p></td></tr><tr><td colspan=\"2\" data-colwidth=\"51,0\"><p>Ottieni Resistenza al danno da <strong>fuoco</strong>. Inoltre, finché <strong>non sei in Crisi</strong>, ottieni anche Resistenza al danno <strong>fisico</strong>.</p><p>Tutto il danno che infliggi diventa da <strong>fuoco</strong>, il suo tipo non può cambiare e ignora le Resistenze; finché sei in <strong>Crisi</strong>, ignora anche le Immunità.</p><p>Quando infliggi danno a <strong>una sola creatura</strong> con un incantesimo, infliggi 10 danni extra.</p></td></tr><tr><td data-colwidth=\"51\"><p><strong>Congedo</strong></p></td><td><p><strong>Oro Fuso</strong></p></td></tr><tr><td colspan=\"2\" data-colwidth=\"51,0\"><p>Infliggi 20 danni da <strong>fuoco</strong> a ciascun nemico a te visibile, oppure 30 danni da <strong>fuoco</strong> se sei in <strong>Crisi</strong>; questo danno ignora Immunità e Resistenze. Poi, tu e ciascun alleato presente in scena recuperate 2 Punti Inventario per ogni nemico ridotto a 0 Punti Vita da questo danno.</p></td></tr></tbody></table><p></p><p></p><table><tbody><tr><td rowspan=\"2\" data-colwidth=\"51\" style=\"width:100px\"><img src=\"icons/creatures/birds/corvid-call-sound-glowing.webp\"></td><td><p>@UUID[Compendium.projectfu.skills.Item.ZWCPjjDOViHlvgEc]{Huginn &amp; Muninn}</p></td></tr><tr><td><p><em>I corvi gemelli, messaggeri e spie degli dèi.</em></p></td></tr><tr><td data-colwidth=\"51\"><p></p></td><td><p><strong>Domini:</strong> conoscenza, memoria, tempeste</p></td></tr><tr><td data-colwidth=\"51\"><p><strong>Fusione</strong></p></td><td><p><strong>Messaggeri Alati</strong></p></td></tr><tr><td colspan=\"2\" data-colwidth=\"51,0\"><p>Ottieni Resistenza al danno da <strong>aria</strong> e da <strong>fulmine</strong>, e sei immune allo status <strong>confuso</strong>.</p><p>Al termine del tuo turno durante un conflitto, puoi scegliere una creatura a te visibile. Se lo fai, scegli un’opzione: il Game Master rivela uno dei <strong>Tratti</strong> di quella creatura; <strong>oppure</strong> il Game Master rivela l’Affinità di quella creatura a un tipo di danno a tua scelta.</p></td></tr><tr><td data-colwidth=\"51\"><p><strong>Congedo</strong></p></td><td><p><strong>Gemelli Nati dalla Tempesta</strong></p></td></tr><tr><td colspan=\"2\" data-colwidth=\"51,0\"><p>Scegli <strong>aria</strong> o <strong>fulmine</strong>. Infliggi 20 danni del tipo scelto a una creatura a te visibile; poi, infliggi 20 danni dell’altro tipo a una creatura a te visibile (la stessa o un’altra). Il danno inflitto da questo effetto ignora le Resistenze, e ignora le Immunità di qualsiasi creatura di cui conosci <strong>due o più Tratti</strong>.</p></td></tr></tbody></table><p></p><p></p><table><tbody><tr><td rowspan=\"2\" data-colwidth=\"51\" style=\"width:100px\"><img src=\"icons/creatures/magical/humanoid-silhouette-dashing-blue.webp\"></td><td><p>@UUID[Compendium.projectfu.skills.Item.Sfsuz6nJWErVBvg8]{Lady Higanbana}</p></td></tr><tr><td><p><em>Lo spirito in lacrime che piange i caduti in battaglia.</em></p></td></tr><tr><td data-colwidth=\"51\"><p></p></td><td><p><strong>Domini:</strong> isolamento, malinconia, morte</p></td></tr><tr><td data-colwidth=\"51\"><p><strong>Fusione</strong></p></td><td><p><strong>Fiori Scarlatti</strong></p></td></tr><tr><td colspan=\"2\" data-colwidth=\"51,0\"><p>Se hai acquisito l’Abilità <strong>Contrattacco</strong>, essa si applica anche agli attacchi a <strong>distanza</strong> dei nemici.</p><p>Durante le scene di conflitto, finché sei <strong>fuso</strong> con questo Arcanum e <strong>non è il tuo turno</strong>, i tuoi attacchi infliggono 5 danni extra, oppure 10 danni extra se sei anche in <strong>Crisi</strong>.</p></td></tr><tr><td data-colwidth=\"51\"><p><strong>Congedo</strong></p></td><td><p><strong>Sudario Sepolcrale</strong></p></td></tr><tr><td colspan=\"2\" data-colwidth=\"51,0\"><p>Infliggi 40 danni da <strong>ombra</strong> a una creatura a te visibile; il danno inflitto da questo effetto ignora Immunità e Resistenze. Se una creatura perde Punti Vita in questo modo, non può recuperare Punti Vita fino all’inizio del tuo prossimo turno.</p></td></tr></tbody></table><p></p><p></p><table><tbody><tr><td rowspan=\"2\" data-colwidth=\"51\" style=\"width:100px\"><img src=\"icons/commodities/currency/coin-engraved-sun-smile-copper.webp\"></td><td><p>@UUID[Compendium.projectfu.skills.Item.1ZMtdobRdrdMZLjL]{Maneki-Neko}</p></td></tr><tr><td><p><em>Il sorridente patrono dei giocatori d’azzardo.</em></p></td></tr><tr><td data-colwidth=\"51\"><p></p></td><td><p><strong>Domini:</strong> coincidenze, imprevisti, prosperità</p></td></tr><tr><td data-colwidth=\"51\"><p><strong>Fusione</strong></p></td><td><p><strong>Zampata</strong></p></td></tr><tr><td colspan=\"2\" data-colwidth=\"51,0\"><p>Dopo che hai tirato i dadi per un Test di Magia o un Test di Precisione, puoi scegliere uno dei numeri mostrati da quei dadi: quel numero diventa il tuo <strong>nyumero miagico</strong> e sostituisce qualsiasi <strong>nyumero miagico</strong> ottenuto in precedenza.</p><p>Dopo che una creatura a te visibile ha tirato i dadi per un Test, se hai un <strong>nyumero miagico</strong>, puoi consumarlo per sostituire con esso il valore mostrato da uno di quei dadi. Non puoi usare questo effetto su un Test che ha generato un <strong>nyumero miagico</strong>, e non puoi generare un <strong>nyumero miagico</strong> con un Test su cui hai usato questo effetto.</p><p>Quando questo Arcanum viene <strong>congedato</strong>, se hai un <strong>nyumero miagico</strong>, lo perdi.</p></td></tr><tr><td data-colwidth=\"51\"><p><strong>Congedo</strong></p></td><td><p><strong>Cascata di Monete</strong></p></td></tr><tr><td colspan=\"2\" data-colwidth=\"51,0\"><p>Infliggi 30 danni <strong>fisici</strong> a ciascun nemico a te visibile. Se hai perso un <strong>nyumero miagico</strong> congedando questo Arcanum, il tipo di questo danno cambia in base al numero perso: <strong>aria</strong> (1 e 6), <strong>fulmine</strong> (2 e 7), <strong>fuoco</strong> (3 e 8), <strong>ghiaccio</strong> (4 e 9), <strong>terra</strong> (5 e 10), <strong>ombra</strong> (11 o superiore).</p></td></tr></tbody></table><p></p><p></p><table><tbody><tr><td rowspan=\"2\" data-colwidth=\"51\" style=\"width:100px\"><img src=\"icons/magic/fire/flame-burning-eye.webp\"></td><td><p>@UUID[Compendium.projectfu.skills.Item.d1LEGde56neUIAeZ]{Marchosias}</p></td></tr><tr><td><p><em>Il più coraggioso e leale tra i celestiali caduti.</em></p></td></tr><tr><td data-colwidth=\"51\"><p></p></td><td><p><strong>Domini:</strong> fuoco, lealtà, vigore</p></td></tr><tr><td data-colwidth=\"51\"><p><strong>Fusione</strong></p></td><td><p><strong>Artigli Glifici</strong></p></td></tr><tr><td colspan=\"2\" data-colwidth=\"51,0\"><p>Sei immune agli status <strong>scosso</strong> e <strong>debole</strong>.</p><p>Una volta per turno durante un conflitto, puoi eseguire l’azione di <strong>Abilità</strong> per infliggere un ammontare di danni <strong>fisici</strong> pari a <strong>【10 + il doppio del numero di Abilità Eroiche che hai acquisito】</strong> a ciascuno di un massimo di due nemici a te visibili. Se lo fai e almeno uno di quei nemici perde Punti Vita a causa di questo danno, ottieni <strong>1 Punto Glifo</strong>.</p><p>Quando questo Arcanum viene congedato, perdi tutti i <strong>Punti Glifo</strong>.</p></td></tr><tr><td data-colwidth=\"51\"><p><strong>Congedo</strong></p></td><td><p><strong>Sigillo di Fuoco</strong></p></td></tr><tr><td colspan=\"2\" data-colwidth=\"51,0\"><p>Infliggi 30 danni da <strong>fuoco</strong> a un nemico a te visibile; questo danno ignora Immunità e Resistenze. Se hai perso <strong>3 o più Punti Glifo</strong> congedando questo Arcanum, scegli un’opzione per questo effetto:</p><ul><li><p>Infligge 10 danni extra.</p></li><li><p>Infligge danno a ciascuno di un massimo di due nemici a te visibili (anziché a un solo nemico).</p></li></ul></td></tr></tbody></table><p></p><p></p><table><tbody><tr><td rowspan=\"2\" data-colwidth=\"51\" style=\"width:100px\"><img src=\"icons/magic/unholy/silhouette-light-fire-blue.webp\"></td><td><p>@UUID[Compendium.projectfu.skills.Item.DZLOjMQSHt5LB5Vf]{Rangda}</p></td></tr><tr><td><p><em>La potente regina delle streghe, maestra delle arti oscure.</em></p></td></tr><tr><td data-colwidth=\"51\"><p></p></td><td><p><strong>Domini:</strong> medicina, stregoneria, veleni</p></td></tr><tr><td data-colwidth=\"51\"><p><strong>Fusione</strong></p></td><td><p><strong>Danza Inquietante</strong></p></td></tr><tr><td colspan=\"2\" data-colwidth=\"51,0\"><p>Dopo che tu e/o uno o più alleati a te visibili perdete Punti Vita, ottieni <strong>1 Punto Stregoneria</strong>.</p><p>Tutto il danno che infliggi diventa da <strong>veleno</strong>, il suo tipo non può cambiare e infliggi danni extra pari ai tuoi attuali <strong>Punti Stregoneria</strong>.</p><p>Quando questo Arcanum viene congedato, perdi tutti i <strong>Punti Stregoneria</strong>.</p></td></tr><tr><td data-colwidth=\"51\"><p><strong>Congedo</strong></p></td><td><p><strong>Banchetto di Corpo e Anima</strong></p></td></tr><tr><td colspan=\"2\" data-colwidth=\"51,0\"><p>Infliggi a un nemico a te visibile un ammontare di danni da <strong>veleno</strong> pari a <strong>【i Punti Stregoneria persi congedando questo Arcanum, moltiplicati per 5】</strong>. Se questo danno riduce quel nemico a 0 Punti Vita, tu e ciascun alleato a te visibile recuperate un ammontare di PV e PM pari al punteggio di <strong>Crisi</strong> di quel nemico.</p></td></tr></tbody></table><p></p><p></p><table><tbody><tr><td rowspan=\"2\" data-colwidth=\"51\" style=\"width:100px\"><img src=\"icons/creatures/abilities/dragon-ice-breath-blue.webp\"></td><td><p>@UUID[Compendium.projectfu.skills.Item.29oLW7n3OmgpzURY]{Tiamat}</p></td></tr><tr><td><p><em>La Madre dei Draghi, sovrana degli oceani e dei serpenti.</em></p></td></tr><tr><td data-colwidth=\"51\"><p></p></td><td><p><strong>Domini:</strong> acqua salata, caos, serpenti</p></td></tr><tr><td data-colwidth=\"51\"><p><strong>Fusione</strong></p></td><td><p><strong>Serpente Supremo</strong></p></td></tr><tr><td colspan=\"2\" data-colwidth=\"51,0\"><p>Ottieni Resistenza al danno da <strong>ghiaccio</strong>.</p><p>Quando infliggi danno, purché quel danno sia da <strong>ghiaccio</strong>, infliggi 5 danni extra e tutto quel danno ignora le Resistenze.</p><p>Una volta per turno durante un conflitto, puoi eseguire l’azione di <strong>Abilità</strong> per eseguire un <strong>attacco gratuito</strong> con un’arma che hai equipaggiato. Se lo fai, tutto il danno inflitto dall’attacco diventa da <strong>ghiaccio</strong>, il suo tipo non può cambiare e ciascuna creatura che perde Punti Vita a causa di esso subisce lo status <strong>lento</strong>.</p></td></tr><tr><td data-colwidth=\"51\"><p><strong>Congedo</strong></p></td><td><p><strong>Maree di un Oceano Infinito</strong></p></td></tr><tr><td colspan=\"2\" data-colwidth=\"51,0\"><p>Scegli un’opzione:</p><ul><li><p>Riempi 2 sezioni di ciascun Orologio presente in scena.</p></li><li><p>Svuota 2 sezioni di ciascun Orologio presente in scena.</p></li><li><p>Costringi ciascun nemico di rango <strong>soldato</strong> presente in scena che sia in <strong>Crisi</strong> e <strong>non sia un Cattivo</strong> ad abbandonare immediatamente la scena.</p></li></ul><p>Dopo che hai usato una qualsiasi delle sue opzioni, questo effetto di <strong>congedo</strong> non è più disponibile fino all’alba successiva.</p></td></tr></tbody></table><p></p>"
+   }
+  },
+  "z3xhzflevgPyf7ah": {
+   "name": "[Handout: Gestire il Mazzo]",
+   "system": {
+    "description": "<h2>GESTIRE IL MAZZO</h2><p>Il tuo <strong>mazzo</strong> è un vero mazzo di carte che puoi comporre come preferisci, purché i dorsi siano identici e tu rispetti le restrizioni seguenti:</p><ul><li><p>Il mazzo contiene esattamente <strong>30 carte: 2 jolly</strong>, più <strong>28</strong> carte suddivise in <strong>4 tipi</strong>, chiamati <strong>segni</strong>; per esempio, in un normale mazzo da poker i <strong>segni</strong> sono <strong>fiori</strong> (@ICON[club]), <strong>quadri</strong> (@ICON[diamond]), <strong>cuori</strong> (@ICON[heart]) e <strong>picche</strong> (@ICON[spade]). Quando crei il mazzo del tuo personaggio, associa ciascun <strong>segno</strong> a un diverso tipo di danno tra <strong>aria</strong>, <strong>terra</strong>, <strong>fuoco</strong> e <strong>ghiaccio</strong>.</p></li><li><p>Per ciascun <strong>segno</strong>, il mazzo contiene <strong>7 carte</strong> con <strong>valori da 1 a 7</strong>.</p></li></ul><p>L’approccio più semplice è usare un mazzo da poker (rimuovendo le <strong>figure</strong> e le <strong>carte numerate da 8 a 10</strong>), ma puoi anche usare gli arcani minori dei tarocchi, carte di giochi di carte collezionabili e molto altro; assicurati soltanto che le combinazioni siano facili da identificare.</p><ul><li><p>Quando inizia un <strong>conflitto</strong>, mescola tutte le 30 carte del tuo <strong>mazzo</strong> e ponilo <strong>coperto</strong> davanti a te, poi pesca <strong>5 carte</strong> per formare la tua <strong>mano</strong> iniziale.</p></li><li><p>Se devi pescare carte e il tuo <strong>mazzo</strong> non ne contiene abbastanza, pescane quante puoi, <strong>rimescola la tua pila degli scarti nel mazzo</strong>, ponilo <strong>coperto</strong>, poi continua a pescare.</p></li><li><p>Quando peschi carte, le prendi dal tuo mazzo e le aggiungi alla tua mano. Normalmente solo tu puoi vedere la tua mano, ma puoi mostrarla agli altri se lo desideri.</p></li><li><p>Quando scarti carte, le prendi dalla tua mano e le metti scoperte nella tua pila degli scarti, nell’ordine che preferisci. L’ordine delle carte nella tua pila degli scarti non può essere modificato, ma chiunque può guardarle.</p></li></ul><p>Il tuo <strong>mazzo</strong>, la tua <strong>mano</strong> e la tua <strong>pila degli scarti</strong> (così come le Abilità e gli effetti a essi collegati) sono disponibili soltanto durante le scene di conflitto; al termine di ogni conflitto, rimescola tutte le 30 carte nel tuo <strong>mazzo</strong> e mettilo da parte.</p><h3>RISOLVERE UN SET</h3><p>Per produrre un determinato effetto, un <strong>set</strong> deve soddisfarne i requisiti <strong>esattamente</strong> (per esempio, risolvere un <strong>set di 5 carte dello stesso valore</strong> non soddisfa i requisiti di <strong>Jackpot</strong>; deve essere composto da <strong>esattamente 4 carte</strong>).</p><ul><li>Quando risolvi un <strong>set</strong> che include dei <strong>jolly</strong>, sei tu a sceglierne il <strong>segno</strong> e il <strong>valore</strong> (da <strong>1</strong> a <strong>7</strong>).</li></ul><p>Se un <strong>set</strong> soddisfa i requisiti di due o più effetti, devi sceglierne e applicarne <strong>uno solo</strong>.</p><h3><strong>Effetti</strong></h3><p>@UUID[Compendium.projectfu.skills.Item.FVmAbnxp6kZyoqkN]{[Handout: Mazzo]}</p>"
+   }
+  },
+  "FVmAbnxp6kZyoqkN": {
+   "name": "[Handout: Mazzo]",
+   "system": {
+    "description": "<p>Se usi un classico mazzo da poker, le corrispondenze consigliate per i semi sono: <strong>aria</strong> (@ICON[diamond]), <strong>terra</strong> (@ICON[club]), <strong>fuoco</strong> (@ICON[heart]) e <strong>ghiaccio</strong> (@ICON[spade]).</p><hr><p><em><strong>Nota</strong>: gli effetti <strong>Blinding Flush</strong>, <strong>Double Trouble</strong> e <strong>Magic Flush</strong> infliggono 10 danni extra se sei di <strong>livello 20 o superiore</strong>, oppure 20 danni extra se sei di livello <strong>40 o superiore.</strong></em></p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><colgroup><col style=\"width:27.9452%\"></col><col style=\"width:72.0548%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Effetto</strong></td><td style=\"height:17px;border-width:1px\"><strong>Requisiti della Combinazione</strong></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Jackpot</strong></td><td style=\"height:17px;border-width:1px\"><strong>4 carte</strong> dello <strong>stesso valore</strong>, <strong>nessuna</strong> delle quali è un <strong>jolly</strong></td></tr></tbody></table><p>Ogni Personaggio Giocante che si è <strong>arreso</strong> ma è ancora narrativamente presente nella scena riprende conoscenza (ciò non annulla gli effetti della sua <strong>Resa</strong>); poi, tu e ogni alleato a te visibile recuperate 777 Punti Vita e 777 Punti Mente.</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><colgroup><col style=\"width:27.9452%\"></col><col style=\"width:72.0548%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Effetto</strong></td><td style=\"height:17px;border-width:1px\"><strong>Requisiti della Combinazione</strong></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Magic Flush</strong></td><td style=\"height:17px;border-width:1px\"><strong>4 carte</strong> di <strong>valori consecutivi</strong> e dello <strong>stesso seme.</strong></td></tr></tbody></table><p>Infliggi danni pari a <strong>【25 + il valore totale delle carte risolte】</strong> a ciascun nemico a te visibile. Il tipo di questo danno corrisponde al <strong>seme</strong> delle carte risolte.</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><colgroup><col style=\"width:27.9452%\"></col><col style=\"width:72.0548%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Effetto</strong></td><td style=\"height:17px;border-width:1px\"><strong>Requisiti della Combinazione</strong></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Blinding Flush</strong></td><td style=\"height:17px;border-width:1px\"><strong>4 carte</strong> di <strong>valori consecutivi</strong></td></tr></tbody></table><p>Infliggi danni pari a <strong>【15 + il valore totale delle carte risolte】</strong> a ciascun nemico a te visibile. Il danno è da <strong>luce</strong> se il valore più alto tra quelle carte è <strong>pari</strong>, oppure da <strong>ombra</strong> se quel valore è <strong>dispari.</strong></p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><colgroup><col style=\"width:27.9452%\"></col><col style=\"width:72.0548%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Effetto</strong></td><td style=\"height:17px;border-width:1px\"><strong>Requisiti della Combinazione</strong></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Full Status</strong></td><td style=\"height:17px;border-width:1px\"><strong>3 carte</strong> dello <strong>stesso valore</strong> + <strong>2 carte</strong> dello <strong>stesso valore.</strong></td></tr></tbody></table><p>Scegli <strong>due</strong> status tra <strong>confuso</strong>, <strong>scosso</strong>, <strong>lento</strong> e <strong>debole</strong>: se <strong>【il valore più alto tra le carte risolte】</strong> è <strong>pari</strong>, tu e ogni alleato a te visibile guarite dagli status scelti; se è <strong>dispari</strong>, ogni nemico a te visibile li subisce.</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><colgroup><col style=\"width:27.9452%\"></col><col style=\"width:72.0548%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Effetto</strong></td><td style=\"height:17px;border-width:1px\"><strong>Requisiti della Combinazione</strong></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Triple Support</strong></td><td style=\"height:17px;border-width:1px\"><strong>3 carte</strong> dello <strong>stesso valore</strong></td></tr></tbody></table><p>Tu e ogni alleato a te visibile recuperate un ammontare di Punti Vita pari a <strong>【il valore totale delle carte risolte, moltiplicato per 3】</strong>.</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><colgroup><col style=\"width:27.9452%\"></col><col style=\"width:72.0548%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Effetto</strong></td><td style=\"height:17px;border-width:1px\"><strong>Requisiti della Combinazione</strong></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Double Trouble</strong></td><td style=\"height:17px;border-width:1px\"><strong>2 carte</strong> dello <strong>stesso valore + 2 carte</strong> dello <strong>stesso valore</strong></td></tr></tbody></table><p>Infliggi danni pari a <strong>【10 + il valore più alto tra le carte risolte】</strong> a ciascuno di <strong>fino a due</strong> nemici diversi a te visibili. Il tipo di questo danno è a tua scelta tra quelli corrispondenti ai <strong>semi</strong> delle carte risolte.</p><table style=\"height:34px;width:100%;border-width:1px;margin-left:auto;margin-right:auto\" border=\"1\"><colgroup><col style=\"width:27.9452%\"></col><col style=\"width:72.0548%\"></col></colgroup><tbody><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Effetto</strong></td><td style=\"height:17px;border-width:1px\"><strong>Requisiti della Combinazione</strong></td></tr><tr style=\"height:17px\"><td style=\"height:17px;border-width:1px\"><strong>Magic Pair</strong></td><td style=\"height:17px;border-width:1px\"><strong>2 carte</strong> dello <strong>stesso valore</strong></td></tr></tbody></table><p>Esegui un <strong>attacco gratuito</strong> con un'arma che hai equipaggiato. Se questo attacco infligge danno, scegli un <strong>seme</strong> tra quelli delle carte risolte; tutto il danno inflitto dall'attacco diventa del tipo corrispondente a quel <strong>seme</strong>.</p>"
+   }
+  },
+  "QwAuh7RXGBQsCb6l": {
+   "name": "Oltre i Reami della Morte",
+   "system": {
+    "description": "<p>Dopo che un'altra creatura a te visibile ha perso Punti Vita, se si trova in <strong>Crisi</strong> e non è un <strong>non morto</strong>, ottieni <strong>1 Punto Sepolcro</strong>. Non puoi mai avere più di <strong>【LA + 1】</strong> Punti Sepolcro.</p><p>Quando vieni ridotto a 0 Punti Vita, <strong>perdi tutti i Punti Sepolcro</strong>; poi, se in questo modo hai perso almeno 1 Punto Sepolcro ed è la <strong>prima volta</strong> che vieni ridotto a 0 PV durante questa scena, i tuoi Punti Vita attuali diventano invece pari a <strong>【LA, moltiplicato per il numero di Punti Sepolcro persi in questo modo】</strong>.</p><hr><p><strong>Recuperi:</strong> @GAIN[(@item.level.value)+(@item.rp.current) hp]{LA × Punti Sepolcro PV}<br><strong>Azzera:</strong> @PROGRESS[beyond-the-realms-of-death reset]{Perdi tutti i Punti Sepolcro}</p>"
+   }
+  },
+  "TWSAdHCgimWCOOOu": {
+   "name": "Breccia (Variante)",
+   "system": {
+    "description": "<p>Puoi usare un’azione e spendere 10 Punti Mente per eseguire un <strong>attacco gratuito</strong> con un’<strong>arma da mischia</strong> equipaggiata; questo attacco <strong>deve</strong> bersagliare una sola creatura. Se l’attacco ha successo, scegli un’opzione:</p><ul><li><p>L’attacco infligge <strong>【LA × 5】</strong> danni extra e il suo danno ignora le Resistenze, ma ignora anche le Vulnerabilità a tutti i tipi di danno diversi da <strong>fisico</strong>.</p></li><li><p>L’attacco non infligge danno e, fino all’inizio del tuo prossimo turno, i tuoi alleati infliggono <strong>【LA × 2】</strong> danni extra al suo bersaglio.</p></li></ul>"
+   },
+   "effects": {
+    "OSF1r3WPkP6JSAYY": {
+     "name": "Breccia (Variante)"
+    }
+   }
+  },
+  "kOEljjCw7bS9FyJv": {
+   "name": "Figli della Tomba",
+   "system": {
+    "description": "<p>Puoi sempre comunicare con le creature <strong>non morte</strong>. Una volta per scena, puoi porre una singola domanda a un <strong>non morto</strong>, che è obbligato a rispondere dicendo la verità.</p>"
+   }
+  },
+  "sfIxI8t0XlJMMVFC": {
+   "name": "Lascia o Raddoppia",
+   "system": {
+    "description": "<p>Prima di effettuare un Test, puoi dichiarare <strong>lascia o raddoppia</strong>. Se lo fai, fino al termine di quel Test, i dadi che tiri e che mostrano un numero <strong>pari</strong> vengono considerati come se quel numero fosse <strong>raddoppiato</strong>, mentre gli altri dadi che tiri vengono considerati come se mostrassero un <strong>1</strong>.</p>"
+   }
+  },
+  "4TxnpOUnaOaTFCP0": {
+   "name": "La Paura è la Chiave",
+   "system": {
+    "description": "<p>Dopo che hai fatto perdere Punti Vita a uno o più nemici, se hai acquisito l’Abilità <strong>Oltre i Reami della Morte</strong> e almeno uno di essi è afflitto dallo status <strong>scosso</strong> e/o <strong>debole</strong>, ottieni 1 Punto Sepolcro e recuperi <strong>【LA × 2】</strong> Punti Mente.</p><hr><p><strong>Risorsa:</strong> @PROGRESS[beyond-the-realms-of-death update 1]{Ottieni 1 Punto Sepolcro}<br><strong>Recuperi:</strong> @GAIN[2*$sl mp]{LA × 2 PM}</p>"
+   }
+  },
+  "oevRD7ES46HQEOKn": {
+   "name": "Per Chi Suona la Campana",
+   "system": {
+    "description": "<p>Quando infliggi danno a uno o più nemici con un incantesimo, puoi spendere 1 Punto Sepolcro. Se lo fai, scegli un’opzione:</p><ul><li><p>Scegli uno di quei nemici: l’incantesimo infligge danni extra pari a <strong>【LA + il numero di status che affliggono il nemico scelto】</strong>.</p></li><li><p>Ciascuno di quei nemici subisce lo status <strong>scosso</strong> dopo che gli effetti dell’incantesimo sono stati risolti.</p></li></ul><hr><p><strong>Risorsa:</strong> @PROGRESS[beyond-the-realms-of-death update -1]{Spendi 1 Punto Sepolcro}</p>"
+   }
+  },
+  "tFbGtEfIudpck8vL": {
+   "name": "Alto o Basso",
+   "system": {
+    "description": "<p>Quando risolvi una combinazione con <strong>Carte Magiche</strong>, se include un <strong>jolly</strong> e/o un <strong>7</strong>, infliggi <strong>【LA】</strong> danni extra fino all’inizio del tuo prossimo turno; se include un <strong>jolly</strong> e/o un <strong>1</strong>, tutto il danno che subisci è ridotto di <strong>【LA】</strong> fino all’inizio del tuo prossimo turno (prima delle Affinità); se non include alcun <strong>jolly</strong>, <strong>1</strong> o <strong>7</strong>, recuperi <strong>【LA × 2】</strong> Punti Vita.</p><hr><p><strong>Ottieni:</strong> @EFFECT[pfu-high-or-low-damage] e/o @EFFECT[pfu-high-or-low-reduction] oppure @GAIN[&amp;sl(\"high-or-low\")*2 hp]{LA × 2 PV}</p>"
+   }
+  },
+  "5zF6JTf6nhKbXr69": {
+   "name": "Carte Magiche",
+   "system": {
+    "description": "<p>Ottieni un <strong>mazzo</strong>, una <strong>mano</strong> e una <strong>pila degli scarti</strong>.</p><p>Durante un conflitto, puoi usare un’azione e spendere fino a <strong>【10 + (LA × 5)】</strong> Punti Mente (minimo 10). Se lo fai, scarta e <strong>risolvi 1 carta</strong> dalla tua mano per ogni 5 PM spesi in questo modo (fino a un massimo di 5 carte; queste carte formano una <strong>combinazione</strong>). Dopo aver risolto l’effetto della <strong>combinazione</strong> (se presente), pesca altrettante carte.</p><hr><p>Per le regole sul <strong>mazzo</strong> e la lista degli <strong>Effetti delle Combinazioni</strong>, consulta: @UUID[Compendium.projectfu.handouts.JournalEntry.ooqMmifaiQc2Rcgc]{Regole dell'Asso di Carte} oppure vedi <strong>Raccolta Bonus</strong>, pagina <strong>8</strong>.<br><strong>Spendi per ogni carta:</strong> @LOSS[5 mp]</p>"
+   }
+  },
+  "ry0CUZsygSpySLBZ": {
+   "system": {
+    "description": "<p>Quando <strong>colpisci</strong> uno o più nemici con un attacco durante il tuo turno, puoi scartare fino a <strong>【LA + 1】</strong> carte. Se lo fai, pesca altrettante carte.</p>"
+   }
+  },
+  "VSWCJDqDERswimf0": {
+   "name": "Girotondo da Incubo",
+   "system": {
+    "description": "<p>Quando lanci un incantesimo offensivo (@ICON[offensive]) con <strong>bersaglio</strong> “Una creatura”, puoi spendere 2 Punti Sepolcro per far sì che il suo <strong>bersaglio</strong> diventi “Ogni creatura presente nella scena” (effettui un singolo Test di Magia e lo confronti con la Difesa Magica di ciascun bersaglio). Se lo fai, tutto il danno inflitto dall’incantesimo diventa <strong>ombra</strong> e il suo tipo non può cambiare.</p><hr><p><strong>Risorsa:</strong> @PROGRESS[beyond-the-realms-of-death update -2]{Spendi 2 Punti Sepolcro}</p>"
+   }
+  },
+  "dHurcgjvmwVBJPvM": {
+   "name": "Carta Trappola",
+   "system": {
+    "description": "<p>Dopo che un nemico a te visibile ha risolto un’azione di <strong>Attacco</strong>, <strong>Obiettivo</strong>, <strong>Abilità</strong> o <strong>Incantesimo</strong>, puoi scartare fino a <strong>【LA + 1】</strong> carte che siano <strong>jolly</strong> o il cui <strong>segno</strong> corrisponda a un tipo di danno in base all’azione del nemico: <strong>ghiaccio (Attacco)</strong>, <strong>fuoco (Obiettivo)</strong>, <strong>terra (Abilità)</strong> o <strong>aria (Incantesimo)</strong>. Se lo fai, pesca altrettante carte; poi puoi eseguire gratuitamente l’azione di <strong>Incantesimo</strong>, lanciando un incantesimo con un costo totale in Punti Mente pari o inferiore a <strong>【LA × 5】</strong> (devi comunque pagarne il costo in PM), e non puoi usare di nuovo questa Abilità fino all’inizio del tuo prossimo turno.</p>"
+   }
+  }
+ }
+}
