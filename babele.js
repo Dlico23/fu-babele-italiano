@@ -30,8 +30,8 @@ Hooks.once('babele.init', (babele) => {
   babele.registerMapping({Actor: system, Item: system, ActiveEffect: system});
 });
 
-// Oggetti copiati da versioni precedenti del sistema hanno la descrizione inglese con piccole differenze di
-// formulazione rispetto al testo attuale. Si usa la traduzione del testo piu' simile solo se e' quasi identico
+// Oggetti copiati da versioni precedenti del sistema hanno la descrizione inglese con differenze di formulazione
+// rispetto al testo attuale. Si usa la traduzione del testo piu' simile solo se e' quasi identico
 // (>= 80% di parole in comune, oppure >= 75% se contiene gli stessi numeri e dadi): altrimenti resta com'e'.
 const FUZZY_SAME_NUMBERS = 0.75;
 const FUZZY_MIN = 0.8;
@@ -39,6 +39,11 @@ const fuzzyIndex = new WeakMap();
 const plain = (t) => t.replace(/@[A-Za-z]+\[[^\]]*\](\{[^}]*\})?/g, ' ').replace(/<[^>]*>/g, ' ');
 const tokens = (t) => new Set(plain(t).toLowerCase().replace(/[^a-z0-9]+/g, ' ').split(' ').filter((w) => w.length > 2));
 const numbers = (t) => (plain(t).match(/\d*d\d+|\d+/gi) ?? []).map((x) => x.toLowerCase()).sort().join(',');
+const similarity = (a, b) => {
+  let common = 0;
+  for (const w of a) if (b.has(w)) common++;
+  return common / (a.size + b.size - common || 1);
+};
 function fuzzyText(v, dict) {
   if (v.length < 60) return undefined;
   let index = fuzzyIndex.get(dict);
@@ -51,13 +56,40 @@ function fuzzyText(v, dict) {
   const n = numbers(v);
   let best = null, bestScore = 0;
   for (const c of index) {
-    let common = 0;
-    for (const w of t) if (c.t.has(w)) common++;
-    const score = common / (t.size + c.t.size - common);
+    const score = similarity(t, c.t);
     if (score < FUZZY_SAME_NUMBERS || (score < FUZZY_MIN && c.n !== n)) continue;
     if (score > bestScore) { bestScore = score; best = c; }
   }
   return best ? dict.texts[best.k] : undefined;
+}
+
+// Ogni regola di projectfu ha un `fuid` stabile (es. "mirage"). Per gli oggetti con descrizione inglese che non
+// coincide col testo attuale si usa la traduzione della voce del compendio con lo stesso fuid, ma solo se la
+// descrizione e' ancora riconoscibile (>= 40% di parole in comune con l'originale inglese del compendio).
+const FUID_MIN = 0.4;
+async function buildFuidIndex(dict) {
+  const map = new Map();
+  for (const pack of game.packs) {
+    if (pack.metadata.packageName !== 'projectfu' || pack.documentName !== 'Item') continue;
+    for (const d of await pack.getDocuments()) {
+      const fuid = d.system?.fuid, en = d.system?.description;
+      const it = typeof en === 'string' ? (dict.texts[en] ?? fuzzyText(en, dict)) : undefined;
+      if (fuid && it && !map.has(fuid)) map.set(fuid, {en, it, t: tokens(en)});
+    }
+  }
+  dict.byFuid = map;
+}
+function fuidChange(doc, out, dict) {
+  const entry = dict.byFuid?.get(doc.system?.fuid);
+  const cur = doc.system?.description;
+  if (!entry || typeof cur !== 'string' || out?.system?.description !== undefined) return;
+  if (cur === entry.it || similarity(tokens(cur), entry.t) < FUID_MIN) return;
+  // gia' in italiano? (parole italiane frequenti piu' numerose di quelle inglesi)
+  const words = plain(cur).toLowerCase().match(/[a-zàèéìòù]+/g) ?? [];
+  const en = words.filter((w) => ['the', 'you', 'your', 'and', 'that', 'with', 'when', 'each', 'after', 'before'].includes(w)).length;
+  const it = words.filter((w) => ['il', 'di', 'che', 'per', 'una', 'del', 'della', 'con', 'quando', 'ogni', 'dopo', 'prima', 'puoi', 'sei'].includes(w)).length;
+  if (en <= it) return;
+  return entry.it;
 }
 
 // Returns the translated value, or undefined when nothing changes. Only exact English originals are replaced,
@@ -99,6 +131,8 @@ function ownChanges(doc, dict) {
     const t = translateValue(v, k, null, dict);
     if (t !== undefined) out[k] = t;
   }
+  const byFuid = fuidChange(doc, out, dict);
+  if (byFuid !== undefined) out.system = {...(out.system ?? {}), description: byFuid};
   return Object.keys(out).length ? out : null;
 }
 
@@ -135,6 +169,7 @@ async function translateWorld({confirm = true} = {}) {
   try {
     ui.notifications.info(t('Start'));
     const dict = await getDict();
+    await buildFuidIndex(dict);
     const stats = {docs: 0};
     for (const collection of [game.actors, game.items, game.journal, game.tables]) {
       for (const doc of collection) {
